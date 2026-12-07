@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "collected_at": "2026-12-07T13:25:56+08:00",
+ "collected_at": "2026-12-07T21:33:22+08:00",
  "accounts": [
   {
    "id": "douyin-1",
@@ -8,185 +8,224 @@
    "name": "AI异常调查所",
    "status": "ok",
    "followers": 70,
-   "total_likes": 2179,
-   "works_count": 95,
+   "total_likes": 2218,
+   "works_count": 98,
    "yesterday": {
     "views": 2373,
     "new_followers_net": 2
    },
    "works": [
     {
-     "title": "池塘里上千只蟾蜍鼓胀爆裂💥德国“死亡池塘”真凶在头顶",
+     "title": "Vibe知识大赏｜5厘米小蘑菇，地下连着1350个足球场？",
      "published_at": "2026-12-07",
-     "views": 70,
-     "likes": 2,
-     "comments": 2,
+     "views": 131,
+     "likes": 4,
+     "comments": 1,
      "shares": 0,
      "favorites": 0,
-     "completion_rate": 0.0455,
+     "completion_rate": 0.0154,
      "new_followers": 0,
-     "avg_watch_seconds": 10,
+     "avg_watch_seconds": 5.0,
+     "id": "7716531730257054991",
+     "url": "https://www.douyin.com/video/7716531730257054991"
+    },
+    {
+     "title": "晴空万里，天上突然下起了肉🥩有人还尝了一口",
+     "published_at": "2026-12-07",
+     "views": 291,
+     "likes": 8,
+     "comments": 1,
+     "shares": 0,
+     "favorites": 3,
+     "completion_rate": 0.0369,
+     "new_followers": 1,
+     "avg_watch_seconds": 7.0,
+     "id": "7716507703065054473",
+     "url": "https://www.douyin.com/video/7716507703065054473"
+    },
+    {
+     "title": "Vibe知识大赏｜南极的冰全化了，海平面涨58米？",
+     "published_at": "2026-12-07",
+     "views": 187,
+     "likes": 8,
+     "comments": 1,
+     "shares": 0,
+     "favorites": 1,
+     "completion_rate": 0.0151,
+     "new_followers": 0,
+     "avg_watch_seconds": 8.0,
+     "id": "7716439140383886601",
+     "url": "https://www.douyin.com/video/7716439140383886601"
+    },
+    {
+     "title": "池塘里上千只蟾蜍鼓胀爆裂💥德国“死亡池塘”真凶在头顶",
+     "published_at": "2026-12-07",
+     "views": 448,
+     "likes": 11,
+     "comments": 4,
+     "shares": 0,
+     "favorites": 1,
+     "completion_rate": 0.032,
+     "new_followers": 1,
+     "avg_watch_seconds": 7.0,
      "id": "7716417077505953043",
      "url": "https://www.douyin.com/video/7716417077505953043"
     },
     {
      "title": "深山里一家人皮肤全是蓝的🔵蓝了上百年，血竟是巧克力色",
      "published_at": "2026-12-07",
-     "views": 454,
-     "likes": 14,
+     "views": 498,
+     "likes": 16,
      "comments": 0,
      "shares": 0,
      "favorites": 2,
-     "completion_rate": 0.0135,
+     "completion_rate": 0.0141,
      "new_followers": 0,
-     "avg_watch_seconds": 6,
+     "avg_watch_seconds": 6.0,
      "id": "7716246923539172646",
      "url": "https://www.douyin.com/video/7716246923539172646"
     },
     {
      "title": "战场上的伤兵，伤口在夜里发出蓝绿光✨发光的人反而活了下来",
      "published_at": "2026-12-06",
-     "views": 464,
+     "views": 470,
      "likes": 29,
      "comments": 0,
      "shares": 1,
      "favorites": 2,
-     "completion_rate": 0.0306,
+     "completion_rate": 0.0301,
      "new_followers": 0,
-     "avg_watch_seconds": 7,
+     "avg_watch_seconds": 7.0,
      "id": "7715876528050949385",
      "url": "https://www.douyin.com/video/7715876528050949385"
     },
     {
      "title": "她一进急诊室，医护接连倒下☠️23人中招",
      "published_at": "2026-12-05",
-     "views": 20,
+     "views": 28,
      "likes": 3,
      "comments": 0,
      "shares": 0,
      "favorites": 0,
-     "completion_rate": 0.1364,
+     "completion_rate": 0.1481,
      "new_followers": 0,
-     "avg_watch_seconds": 8,
+     "avg_watch_seconds": 9.0,
      "id": "7715829869476662570",
      "url": "https://www.douyin.com/video/7715829869476662570"
     },
     {
      "title": "Vibe知识大赏｜1 克回形针，藏着比广岛原子弹还大的能量？",
      "published_at": "2026-12-05",
-     "views": 14,
+     "views": 15,
      "likes": 2,
      "comments": 0,
      "shares": 0,
      "favorites": 0,
      "completion_rate": 0.0,
      "new_followers": 0,
-     "avg_watch_seconds": 2,
+     "avg_watch_seconds": 2.0,
      "id": "7715789181078801699",
      "url": "https://www.douyin.com/video/7715789181078801699"
     },
     {
      "title": "养老院里的“死神猫”🐈⬛它跳上谁的床，谁就快要走了",
      "published_at": "2026-12-05",
-     "views": 9,
+     "views": 12,
      "likes": 2,
      "comments": 0,
      "shares": 0,
      "favorites": 0,
      "completion_rate": 0.0,
      "new_followers": 0,
-     "avg_watch_seconds": 2,
+     "avg_watch_seconds": 2.0,
      "id": "7715767141294705929",
      "url": "https://www.douyin.com/video/7715767141294705929"
     },
     {
      "title": "Vibe知识大赏｜脑子里的神经元比地球上的人还多 10 倍？",
      "published_at": "2026-12-05",
-     "views": 385,
+     "views": 388,
      "likes": 10,
      "comments": 0,
      "shares": 0,
      "favorites": 3,
      "completion_rate": 0.0129,
      "new_followers": 0,
-     "avg_watch_seconds": 6,
+     "avg_watch_seconds": 6.0,
      "id": "7715697561067212070",
      "url": "https://www.douyin.com/video/7715697561067212070"
     },
     {
      "title": "一个村子的人走着走着就睡着了😴一睡好几天，醒来什么都不记得",
      "published_at": "2026-12-05",
-     "views": 477,
+     "views": 484,
      "likes": 11,
      "comments": 0,
      "shares": 0,
      "favorites": 5,
      "completion_rate": 0.0094,
      "new_followers": 0,
-     "avg_watch_seconds": 4,
+     "avg_watch_seconds": 4.0,
      "id": "7715675626866248969",
      "url": "https://www.douyin.com/video/7715675626866248969"
     },
     {
      "title": "整条街的帽匠一个接一个疯了🎩凶手竟然藏在帽子里",
      "published_at": "2026-12-05",
-     "views": 354,
+     "views": 360,
      "likes": 5,
      "comments": 0,
      "shares": 1,
      "favorites": 2,
-     "completion_rate": 0.0104,
+     "completion_rate": 0.0103,
      "new_followers": 0,
-     "avg_watch_seconds": 8,
+     "avg_watch_seconds": 8.0,
      "id": "7715642718549970217",
      "url": "https://www.douyin.com/video/7715642718549970217"
     },
     {
      "title": "Vibe知识大赏｜一本书掉地上，约等于−2.5级地震？",
      "published_at": "2026-12-05",
-     "views": 487,
+     "views": 492,
      "likes": 5,
      "comments": 0,
      "shares": 0,
      "favorites": 2,
-     "completion_rate": 0.0158,
+     "completion_rate": 0.0156,
      "new_followers": 0,
-     "avg_watch_seconds": 7,
      "id": "7715605077712506148",
      "url": "https://www.douyin.com/video/7715605077712506148"
     },
     {
      "title": "它和人一模一样，你却浑身发毛🤖越像人越可怕",
      "published_at": "2026-12-05",
-     "views": 568,
+     "views": 570,
      "likes": 27,
      "comments": 0,
      "shares": 2,
      "favorites": 6,
-     "completion_rate": 0.0605,
+     "completion_rate": 0.0603,
      "new_followers": 2,
-     "avg_watch_seconds": 8,
      "id": "7715503959363816704",
      "url": "https://www.douyin.com/video/7715503959363816704"
     },
     {
      "title": "一夜之间，雪地上全是魔鬼的蹄印😱翻墙、过屋顶、钻水管",
      "published_at": "2026-12-04",
-     "views": 14,
+     "views": 15,
      "likes": 2,
      "comments": 0,
      "shares": 0,
      "favorites": 0,
-     "completion_rate": 0.0588,
+     "completion_rate": 0.0556,
      "new_followers": 0,
-     "avg_watch_seconds": 3,
      "id": "7715461441360301346",
      "url": "https://www.douyin.com/video/7715461441360301346"
     },
     {
      "title": "Vibe知识大赏｜一粒沙挡住的一小块天空里，藏着1万个星系？",
      "published_at": "2026-12-04",
-     "views": 20,
+     "views": 21,
      "likes": 2,
      "comments": 0,
      "shares": 0,
@@ -199,7 +238,7 @@
     {
      "title": "史上最著名的鬼照📸楼梯上飘下一个女人，台阶竟透过了她的身体",
      "published_at": "2026-12-04",
-     "views": 30,
+     "views": 31,
      "likes": 4,
      "comments": 0,
      "shares": 1,
@@ -212,12 +251,12 @@
     {
      "title": "Vibe知识大赏｜一根针落地听不见，最响的声音有多响？",
      "published_at": "2026-12-04",
-     "views": 434,
+     "views": 450,
      "likes": 10,
      "comments": 0,
      "shares": 0,
      "favorites": 4,
-     "completion_rate": 0.0082,
+     "completion_rate": 0.01,
      "new_followers": 0,
      "id": "7715326020131245327",
      "url": "https://www.douyin.com/video/7715326020131245327"
@@ -225,12 +264,12 @@
     {
      "title": "手早就截掉了，半夜却疼得钻心👻碰一下脸，“鬼手”竟有感觉",
      "published_at": "2026-12-04",
-     "views": 615,
+     "views": 624,
      "likes": 32,
      "comments": 0,
-     "shares": 1,
+     "shares": 2,
      "favorites": 2,
-     "completion_rate": 0.0424,
+     "completion_rate": 0.0418,
      "new_followers": 0,
      "id": "7715303793247718707",
      "url": "https://www.douyin.com/video/7715303793247718707"
@@ -238,12 +277,12 @@
     {
      "title": "蚂蚁被“附身”变成僵尸🐜正午准时咬住叶子死去",
      "published_at": "2026-12-04",
-     "views": 237,
+     "views": 242,
      "likes": 4,
      "comments": 0,
      "shares": 0,
      "favorites": 1,
-     "completion_rate": 0.0147,
+     "completion_rate": 0.0144,
      "new_followers": 0,
      "id": "7715271551414734120",
      "url": "https://www.douyin.com/video/7715271551414734120"
@@ -264,12 +303,12 @@
     {
      "title": "碰到湖水就变成石头？非洲这个血红色的湖太邪门了🪨",
      "published_at": "2026-12-04",
-     "views": 736,
-     "likes": 12,
+     "views": 771,
+     "likes": 13,
      "comments": 0,
      "shares": 1,
      "favorites": 5,
-     "completion_rate": 0.0209,
+     "completion_rate": 0.0211,
      "new_followers": 0,
      "id": "7715133095388663040",
      "url": "https://www.douyin.com/video/7715133095388663040"
@@ -277,7 +316,7 @@
     {
      "title": "南极冰川一直在“流血”🩸百年后才知道真相",
      "published_at": "2026-12-03",
-     "views": 325,
+     "views": 326,
      "likes": 3,
      "comments": 0,
      "shares": 0,
@@ -290,7 +329,7 @@
     {
      "title": "Vibe知识大赏｜一杯热茶一路加热，会撞上什么？",
      "published_at": "2026-12-03",
-     "views": 18,
+     "views": 19,
      "likes": 3,
      "comments": 0,
      "shares": 0,
@@ -303,12 +342,12 @@
     {
      "title": "🖐️她的左手不听使唤竟一把掐住了自己的喉咙，是恶灵附身吗？",
      "published_at": "2026-12-03",
-     "views": 149,
+     "views": 154,
      "likes": 2,
      "comments": 0,
      "shares": 0,
      "favorites": 0,
-     "completion_rate": 0.0241,
+     "completion_rate": 0.0231,
      "new_followers": 0,
      "id": "7715024106642541859",
      "url": "https://www.douyin.com/video/7715024106642541859"
@@ -316,7 +355,7 @@
     {
      "title": "Vibe知识大赏｜指甲盖大的芯片里，开关比银河系的星星还多？",
      "published_at": "2026-12-03",
-     "views": 324,
+     "views": 325,
      "likes": 10,
      "comments": 0,
      "shares": 0,
@@ -329,12 +368,12 @@
     {
      "title": "⚰️打开法老墓的人一个接一个死去…“法老的诅咒”真的存在吗？",
      "published_at": "2026-12-03",
-     "views": 456,
+     "views": 458,
      "likes": 10,
      "comments": 1,
      "shares": 0,
      "favorites": 1,
-     "completion_rate": 0.0133,
+     "completion_rate": 0.0132,
      "new_followers": 0,
      "id": "7714931623245991202",
      "url": "https://www.douyin.com/video/7714931623245991202"
@@ -342,7 +381,7 @@
     {
      "title": "👻树林里走了一整夜，天亮发现又回到原地…",
      "published_at": "2026-12-03",
-     "views": 1115,
+     "views": 1118,
      "likes": 22,
      "comments": 0,
      "shares": 0,
@@ -355,8 +394,8 @@
     {
      "title": "Vibe知识大赏｜你呼出的一口气，分子能排到海王星？",
      "published_at": "2026-12-03",
-     "views": 431,
-     "likes": 9,
+     "views": 433,
+     "likes": 10,
      "comments": 0,
      "shares": 0,
      "favorites": 0,
@@ -386,7 +425,7 @@
      "comments": 0,
      "shares": 0,
      "favorites": 0,
-     "completion_rate": 0.0577,
+     "completion_rate": 0.0566,
      "new_followers": 0,
      "id": "7714714627002731810",
      "url": "https://www.douyin.com/video/7714714627002731810"
@@ -425,7 +464,7 @@
      "comments": 0,
      "shares": 0,
      "favorites": 0,
-     "completion_rate": 0.006,
+     "completion_rate": 0.0059,
      "new_followers": 0,
      "id": "7714583735584165146",
      "url": "https://www.douyin.com/video/7714583735584165146"
@@ -433,12 +472,12 @@
     {
      "title": "😨她坚信丈夫被“调包”了，可一打电话她就认出来了",
      "published_at": "2026-12-02",
-     "views": 624,
+     "views": 628,
      "likes": 9,
      "comments": 0,
      "shares": 0,
      "favorites": 2,
-     "completion_rate": 0.0246,
+     "completion_rate": 0.0245,
      "new_followers": 0,
      "id": "7714559942363057449",
      "url": "https://www.douyin.com/video/7714559942363057449"
@@ -446,12 +485,12 @@
     {
      "title": "💓医生宣布死亡，几分钟后监护仪上竟又跳出了心跳",
      "published_at": "2026-12-02",
-     "views": 2454,
-     "likes": 79,
+     "views": 2587,
+     "likes": 80,
      "comments": 4,
      "shares": 3,
      "favorites": 26,
-     "completion_rate": 0.1294,
+     "completion_rate": 0.128,
      "new_followers": 9,
      "id": "7714529699422129471",
      "url": "https://www.douyin.com/video/7714529699422129471"
@@ -459,7 +498,7 @@
     {
      "title": "Vibe知识大赏｜你坐着不动，正以每秒370公里狂奔？",
      "published_at": "2026-12-02",
-     "views": 118,
+     "views": 119,
      "likes": 10,
      "comments": 0,
      "shares": 0,
@@ -472,12 +511,12 @@
     {
      "title": "女孩们集体“中邪”，19人被当成女巫处死，真凶在面包里？",
      "published_at": "2026-12-02",
-     "views": 688,
+     "views": 701,
      "likes": 25,
      "comments": 0,
      "shares": 0,
      "favorites": 4,
-     "completion_rate": 0.0153,
+     "completion_rate": 0.015,
      "new_followers": 0,
      "id": "7714391596732550451",
      "url": "https://www.douyin.com/video/7714391596732550451"
@@ -485,12 +524,12 @@
     {
      "title": "👻深夜问通灵板“这里还有别人吗”，指针自己滑向YES",
      "published_at": "2026-12-01",
-     "views": 448,
+     "views": 449,
      "likes": 15,
      "comments": 0,
      "shares": 1,
      "favorites": 6,
-     "completion_rate": 0.0393,
+     "completion_rate": 0.0392,
      "new_followers": 0,
      "id": "7714344301634915624",
      "url": "https://www.douyin.com/video/7714344301634915624"
@@ -498,7 +537,7 @@
     {
      "title": "Vibe知识大赏｜你家这罐蜂蜜，蜜蜂飞了能绕地球几圈？",
      "published_at": "2026-12-01",
-     "views": 598,
+     "views": 599,
      "likes": 7,
      "comments": 0,
      "shares": 0,
@@ -511,7 +550,7 @@
     {
      "title": "🧛村民挖开19岁女孩的坟，发现她心脏里还有血…",
      "published_at": "2026-12-01",
-     "views": 876,
+     "views": 877,
      "likes": 21,
      "comments": 0,
      "shares": 2,
@@ -524,38 +563,38 @@
     {
      "title": "💀她坚信自己早就死了，没有心没有脑…医生扫描大脑后沉默了",
      "published_at": "2026-12-01",
-     "views": 4487,
+     "views": 4511,
      "likes": 49,
      "comments": 1,
      "shares": 3,
-     "favorites": 22,
-     "completion_rate": 0.0346,
-     "new_followers": 2,
+     "favorites": 23,
+     "completion_rate": 0.0345,
+     "new_followers": 3,
      "id": "7714031031094873382",
      "url": "https://www.douyin.com/video/7714031031094873382"
     },
     {
      "title": "挪威山谷飘光球，雷达拍到了…山谷是一节电池？",
      "published_at": "2026-11-30",
-     "views": 22,
+     "views": 23,
      "likes": 2,
      "comments": 0,
      "shares": 0,
      "favorites": 0,
-     "completion_rate": 0.0385,
+     "completion_rate": 0.037,
      "new_followers": 0,
      "id": "7713974153468038454",
      "url": "https://www.douyin.com/video/7713974153468038454"
     },
     {
-     "title": "Vibe知识大赏｜1 块钱从公元元年存到今天，硬币比 260…",
+     "title": "Vibe知识大赏｜1块钱从公元元年存到今天",
      "published_at": "2026-11-30",
-     "views": 692,
+     "views": 701,
      "likes": 2,
      "comments": 0,
      "shares": 0,
      "favorites": 0,
-     "completion_rate": 0.0413,
+     "completion_rate": 0.0409,
      "new_followers": 0,
      "id": "7713933915836124459",
      "url": "https://www.douyin.com/video/7713933915836124459"
@@ -587,9 +626,9 @@
      "url": "https://www.douyin.com/video/7713841709309791551"
     },
     {
-     "title": "她被炸伤昏迷，醒来后一开口变成了“外国人”",
+     "title": "她被炸伤昏迷，醒来后一开口变成了“外国人”全城都不卖东西给她",
      "published_at": "2026-11-30",
-     "views": 13,
+     "views": 14,
      "likes": 3,
      "comments": 0,
      "shares": 0,
@@ -602,7 +641,7 @@
     {
      "title": "王宫长廊深夜传来王后的尖叫…几百人走一遍，怪事真的扎堆了😱",
      "published_at": "2026-11-30",
-     "views": 789,
+     "views": 790,
      "likes": 20,
      "comments": 0,
      "shares": 0,
@@ -633,7 +672,7 @@
      "comments": 0,
      "shares": 0,
      "favorites": 0,
-     "completion_rate": 0.0135,
+     "completion_rate": 0.0134,
      "new_followers": 0,
      "id": "7713648474385829171",
      "url": "https://www.douyin.com/video/7713648474385829171"
@@ -652,9 +691,9 @@
      "url": "https://www.douyin.com/video/7713601558088338751"
     },
     {
-     "title": "Vibe知识大赏｜海里的病毒排成一排，能排出银河系吗？",
+     "title": "海里的病毒排成一排，能排出银河系吗？",
      "published_at": "2026-11-29",
-     "views": 43,
+     "views": 44,
      "likes": 2,
      "comments": 0,
      "shares": 0,
@@ -704,14 +743,14 @@
      "url": "https://www.douyin.com/video/7713447873899220233"
     },
     {
-     "title": "每次快睡着，脑子里就“砰”一声巨响，每5个人就有1个？💥😱",
+     "title": "每次快睡着，脑子里就“砰”一声巨响每5个人就有1个？💥😱",
      "published_at": "2026-11-29",
-     "views": 767,
+     "views": 770,
      "likes": 18,
      "comments": 3,
      "shares": 0,
      "favorites": 3,
-     "completion_rate": 0.0189,
+     "completion_rate": 0.0188,
      "new_followers": 0,
      "id": "7713418960233843987",
      "url": "https://www.douyin.com/video/7713418960233843987"
@@ -724,7 +763,7 @@
      "comments": 0,
      "shares": 0,
      "favorites": 1,
-     "completion_rate": 0.0255,
+     "completion_rate": 0.0254,
      "new_followers": 0,
      "id": "7713378063958035748",
      "url": "https://www.douyin.com/video/7713378063958035748"
@@ -737,7 +776,7 @@
      "comments": 0,
      "shares": 0,
      "favorites": 0,
-     "completion_rate": 0.0148,
+     "completion_rate": 0.0147,
      "new_followers": 1,
      "id": "7713277135443578154",
      "url": "https://www.douyin.com/video/7713277135443578154"
@@ -758,7 +797,7 @@
     {
      "title": "Vibe知识大赏｜太阳 1 秒放出的能量，够全人类用 60 万年",
      "published_at": "2026-11-28",
-     "views": 78,
+     "views": 80,
      "likes": 4,
      "comments": 1,
      "shares": 0,
@@ -776,13 +815,13 @@
      "comments": 0,
      "shares": 0,
      "favorites": 0,
-     "completion_rate": 0.05,
+     "completion_rate": 0.0488,
      "new_followers": 0,
      "id": "7713169143276555554",
      "url": "https://www.douyin.com/video/7713169143276555554"
     },
     {
-     "title": "#化学知识点分享 #vibe知识大赏 #化学结构 #化学反应可视化 什么是化合价？",
+     "title": "什么是化合价？",
      "published_at": "2026-11-28",
      "views": 22,
      "likes": 4,
@@ -795,14 +834,14 @@
      "url": "https://www.douyin.com/video/7713152231840042230"
     },
     {
-     "title": "Vibe知识大赏｜地球上有多少只蚂蚁？算出来比银河系的星星还…",
+     "title": "Vibe知识大赏｜地球上有多少只蚂蚁？",
      "published_at": "2026-11-28",
-     "views": 26,
-     "likes": 2,
+     "views": 298,
+     "likes": 7,
      "comments": 0,
      "shares": 0,
-     "favorites": 0,
-     "completion_rate": 0.0,
+     "favorites": 1,
+     "completion_rate": 0.0065,
      "new_followers": 0,
      "id": "7713099371981655323",
      "url": "https://www.douyin.com/video/7713099371981655323"
@@ -815,7 +854,7 @@
      "comments": 0,
      "shares": 0,
      "favorites": 3,
-     "completion_rate": 0.0338,
+     "completion_rate": 0.0337,
      "new_followers": 1,
      "id": "7713075867907296566",
      "url": "https://www.douyin.com/video/7713075867907296566"
@@ -841,7 +880,7 @@
      "comments": 0,
      "shares": 0,
      "favorites": 3,
-     "completion_rate": 0.0201,
+     "completion_rate": 0.0212,
      "new_followers": 0,
      "id": "7713008182083226922",
      "url": "https://www.douyin.com/video/7713008182083226922"
@@ -875,12 +914,12 @@
     {
      "title": "Vibe知识大赏｜1 万亿秒有多久？倒回去已经是冰河时代",
      "published_at": "2026-11-27",
-     "views": 580,
+     "views": 607,
      "likes": 9,
      "comments": 0,
      "shares": 3,
      "favorites": 1,
-     "completion_rate": 0.0209,
+     "completion_rate": 0.0222,
      "new_followers": 0,
      "id": "7712821752744693027",
      "url": "https://www.douyin.com/video/7712821752744693027"
@@ -893,7 +932,7 @@
      "comments": 0,
      "shares": 0,
      "favorites": 0,
-     "completion_rate": 0.0422,
+     "completion_rate": 0.0414,
      "new_followers": 0,
      "id": "7712797285020667179",
      "url": "https://www.douyin.com/video/7712797285020667179"
@@ -906,7 +945,7 @@
      "comments": 0,
      "shares": 1,
      "favorites": 0,
-     "completion_rate": 0.0253,
+     "completion_rate": 0.0252,
      "new_followers": 0,
      "id": "7712728441434557750",
      "url": "https://www.douyin.com/video/7712728441434557750"
@@ -927,12 +966,12 @@
     {
      "title": "5000公里外都听得到的深海怪吼，有人说是克苏鲁醒了🐙",
      "published_at": "2026-11-27",
-     "views": 1650,
-     "likes": 25,
+     "views": 1663,
+     "likes": 26,
      "comments": 1,
      "shares": 0,
      "favorites": 21,
-     "completion_rate": 0.0552,
+     "completion_rate": 0.0555,
      "new_followers": 2,
      "id": "7712674005160938803",
      "url": "https://www.douyin.com/video/7712674005160938803"
@@ -940,12 +979,12 @@
     {
      "title": "Vibe知识大赏｜把一滴水放大 4 万亿倍，最后看到了什么？",
      "published_at": "2026-11-27",
-     "views": 1626,
+     "views": 1644,
      "likes": 16,
      "comments": 1,
      "shares": 4,
      "favorites": 1,
-     "completion_rate": 0.0238,
+     "completion_rate": 0.0235,
      "new_followers": 2,
      "id": "7712635633998613795",
      "url": "https://www.douyin.com/video/7712635633998613795"
@@ -964,14 +1003,14 @@
      "url": "https://www.douyin.com/video/7712534608889384202"
     },
     {
-     "title": "海拔5000米的雪山冰湖，湖底躺着几百具骸骨💀DNA揭开更…",
+     "title": "海拔5000米的雪山冰湖，湖底躺着几百具骸骨",
      "published_at": "2026-11-26",
-     "views": 151,
+     "views": 152,
      "likes": 3,
      "comments": 1,
      "shares": 0,
      "favorites": 0,
-     "completion_rate": 0.0694,
+     "completion_rate": 0.0685,
      "new_followers": 0,
      "id": "7712489805266930978",
      "url": "https://www.douyin.com/video/7712489805266930978"
@@ -984,7 +1023,7 @@
      "comments": 0,
      "shares": 0,
      "favorites": 0,
-     "completion_rate": 0.0152,
+     "completion_rate": 0.0149,
      "new_followers": 0,
      "id": "7712449531987905830",
      "url": "https://www.douyin.com/video/7712449531987905830"
@@ -997,7 +1036,7 @@
      "comments": 0,
      "shares": 0,
      "favorites": 0,
-     "completion_rate": 0.0484,
+     "completion_rate": 0.0476,
      "new_followers": 0,
      "id": "7712428333782404387",
      "url": "https://www.douyin.com/video/7712428333782404387"
@@ -1096,12 +1135,12 @@
     {
      "title": "千万别盯着镜子看10分钟，48%的人看到了怪物😱",
      "published_at": "2026-11-25",
-     "views": 367,
+     "views": 381,
      "likes": 4,
      "comments": 0,
      "shares": 6,
      "favorites": 1,
-     "completion_rate": 0.0455,
+     "completion_rate": 0.0464,
      "new_followers": 0,
      "id": "7712055621738106127",
      "url": "https://www.douyin.com/video/7712055621738106127"
@@ -1161,7 +1200,7 @@
     {
      "title": "Vibe知识大赏｜一张纸对折42次，能有多厚？",
      "published_at": "2026-11-25",
-     "views": 746,
+     "views": 748,
      "likes": 4,
      "comments": 0,
      "shares": 1,
@@ -1237,9 +1276,9 @@
      "url": "https://www.douyin.com/video/7711252269475401014"
     },
     {
-     "title": "#vibe知识大赏 #星座 狮子座",
+     "title": "狮子座",
      "published_at": "2026-11-07",
-     "views": 218,
+     "views": 219,
      "likes": 13,
      "comments": 2,
      "shares": 1,
@@ -1276,33 +1315,52 @@
    "name": "知识探索者",
    "status": "ok",
    "followers": 11000,
-   "total_likes": 3452,
-   "works_count": 99,
+   "works_count": 101,
    "yesterday": {
     "views": 15000,
-    "new_followers_net": 3,
-    "likes": 313,
-    "comments": 23,
-    "shares": 136
+    "new_followers_net": 3
    },
    "works": [
     {
-     "title": "Vibe知识大赏｜一粒沙挡住的那一小块天空里，藏着1万个星系？宇宙的星星比地球的沙子还多",
+     "title": "Vibe知识大赏｜你脑子里的神经元比地球上的人还多 10 倍？半粒米大的脑组织就有 1400 TB 数据",
      "published_at": "2026-12-07",
-     "views": 746,
-     "likes": 10,
+     "views": 365,
+     "likes": 6,
+     "comments": 2,
+     "shares": 1,
+     "favorites": 0,
+     "id": "3xi8qnchde5cby4",
+     "url": "https://www.kuaishou.com/short-video/3xi8qnchde5cby4"
+    },
+    {
+     "title": "Vibe知识大赏｜一本书掉地上约等于 −2.5 级地震？每加 1 级能量翻 32 倍，恐龙灭绝那天约 12 级",
+     "published_at": "2026-12-07",
+     "views": 763,
+     "likes": 8,
+     "comments": 1,
+     "shares": 0,
+     "favorites": 0,
+     "completion_rate": 0.01,
+     "id": "3x4ddxjcn7i4sg6",
+     "url": "https://www.kuaishou.com/short-video/3x4ddxjcn7i4sg6"
+    },
+    {
+     "title": "Vibe知识大赏｜把整个银河系缩成一把沙子，每粒沙都是一颗星？银河系有 1000–4000 亿颗星",
+     "published_at": "2026-12-06",
+     "views": 777,
+     "likes": 11,
      "comments": 2,
      "shares": 0,
      "favorites": 0,
-     "completion_rate": 0.015,
+     "completion_rate": 0.014,
      "id": "3xc8n7d6z2vpc3u",
      "url": "https://www.kuaishou.com/short-video/3xc8n7d6z2vpc3u"
     },
     {
-     "title": "Vibe知识大赏｜一根针落地几乎听不见，地球上最响的声音有多响？160公里外还有172分贝，绕地球4圈",
+     "title": "Vibe知识大赏｜一根针掉地上居然能听见？耳朵每秒接收 4 万次振动，1 根头发丝就能听见",
      "published_at": "2026-12-06",
-     "views": 823,
-     "likes": 10,
+     "views": 836,
+     "likes": 11,
      "comments": 2,
      "favorites": 2,
      "completion_rate": 0.005,
@@ -1310,45 +1368,42 @@
      "url": "https://www.kuaishou.com/short-video/3x3nzv5sagaug79"
     },
     {
-     "title": "Vibe知识大赏｜你每天走的5000步，全人类加起来一天就超过旅行者1号？一起走4年到比邻星",
+     "title": "Vibe知识大赏｜你每天走的 5000 步，等于走了 4 公里？一步 75 厘米，人生要走约 20 万公里",
      "published_at": "2026-12-06",
-     "views": 777,
-     "likes": 15,
+     "views": 795,
+     "likes": 16,
      "comments": 3,
-     "shares": 0,
      "favorites": 0,
      "completion_rate": 0.002,
      "id": "3x2y4km9qtwp6ac",
      "url": "https://www.kuaishou.com/short-video/3x2y4km9qtwp6ac"
     },
     {
-     "title": "Vibe知识大赏｜一杯60°C的热茶一路加热，会撞上什么？人类造过的最高温：5.5万亿°C",
-     "published_at": "2026-12-06",
-     "views": 814,
+     "title": "Vibe知识大赏｜喝一口刚烧开的热水，为什么比凉水“辣”10 倍？65℃ 就能烫伤",
+     "published_at": "2026-12-05",
+     "views": 819,
      "likes": 18,
      "comments": 2,
-     "shares": 0,
      "favorites": 1,
      "completion_rate": 0.006,
      "id": "3xw7xtx8xkyp73i",
      "url": "https://www.kuaishou.com/short-video/3xw7xtx8xkyp73i"
     },
     {
-     "title": "Vibe知识大赏｜指甲盖大的芯片里，开关比银河系的星星还多？人类造的晶体管比全世界沙粒还多",
+     "title": "Vibe知识大赏｜一块指甲盖大的芯片里有 300 亿个晶体管？5 纳米比头发丝细 2 万倍",
      "published_at": "2026-12-05",
-     "views": 941,
+     "views": 947,
      "likes": 18,
      "comments": 1,
-     "shares": 0,
      "favorites": 0,
      "completion_rate": 0.003,
      "id": "3xahejdjrr48pjw",
      "url": "https://www.kuaishou.com/short-video/3xahejdjrr48pjw"
     },
     {
-     "title": "Vibe知识大赏｜你呼出的一口气，分子排成一排能到海王星？你这口气里还有凯撒的分子",
+     "title": "Vibe知识大赏｜一口气能憋多久？普通人只能憋 30 秒，极限能憋 20 多分钟？",
      "published_at": "2026-12-05",
-     "views": 875,
+     "views": 881,
      "likes": 20,
      "comments": 2,
      "favorites": 0,
@@ -1357,9 +1412,9 @@
      "url": "https://www.kuaishou.com/short-video/3xccsss486sacf4"
     },
     {
-     "title": "Vibe知识大赏｜全世界1秒钟下的雨，能灌满一个西湖？一年的雨滴排成一排，直通银河系中心",
-     "published_at": "2026-12-05",
-     "views": 872,
+     "title": "Vibe知识大赏｜一场雨下了几百万年？雨滴比头发丝还细，1 毫米的雨滴含 100 亿个分子",
+     "published_at": "2026-12-04",
+     "views": 877,
      "likes": 19,
      "comments": 5,
      "favorites": 0,
@@ -1368,10 +1423,10 @@
      "url": "https://www.kuaishou.com/short-video/3xpxznyrzf5hdx9"
     },
     {
-     "title": "皮影戏·西游记 第一回｜石猴出世",
+     "title": "Vibe知识大赏｜两千年的皮影戏是怎么发明的？皮影的眼睛是用针扎出来的",
      "published_at": "2026-12-04",
-     "views": 979,
-     "likes": 22,
+     "views": 984,
+     "likes": 23,
      "comments": 3,
      "favorites": 3,
      "completion_rate": 0.009,
@@ -1379,9 +1434,9 @@
      "url": "https://www.kuaishou.com/short-video/3xiamcwba9ds77m"
     },
     {
-     "title": "Vibe知识大赏｜一粒比芝麻还小的太空碎屑，撞上来像一辆车？神舟二十号就被它打裂了窗",
+     "title": "Vibe知识大赏｜“天宫”空间站的垃圾去哪了？太空碎片每秒飞 8 公里，撞上就变成子弹",
      "published_at": "2026-12-04",
-     "views": 925,
+     "views": 928,
      "likes": 16,
      "comments": 1,
      "favorites": 1,
@@ -1390,9 +1445,9 @@
      "url": "https://www.kuaishou.com/short-video/3xahgh2bbu9saye"
     },
     {
-     "title": "Vibe知识大赏｜你坐着一动不动，其实正以每秒370公里狂奔？",
+     "title": "Vibe知识大赏｜你坐着不动，其实正以每秒 30 公里狂奔？地球一秒带你跑 30 公里",
      "published_at": "2026-12-04",
-     "views": 894,
+     "views": 899,
      "likes": 21,
      "comments": 1,
      "favorites": 0,
@@ -1401,20 +1456,20 @@
      "url": "https://www.kuaishou.com/short-video/3x7fdu2tw82yjig"
     },
     {
-     "title": "Vibe知识大赏｜你家这罐蜂蜜，蜜蜂飞了能绕地球几圈？全世界加起来飞到37光年外",
-     "published_at": "2026-12-04",
-     "views": 867,
+     "title": "Vibe知识大赏｜你吃的蜂蜜其实是蜜蜂的“呕吐物”？蜜蜂一生只能产约半茶匙蜜",
+     "published_at": "2026-12-03",
+     "views": 873,
      "likes": 23,
      "comments": 2,
      "favorites": 1,
-     "completion_rate": 0.007,
+     "completion_rate": 0.008,
      "id": "3x69s57z7k8zav2",
      "url": "https://www.kuaishou.com/short-video/3x69s57z7k8zav2"
     },
     {
-     "title": "Vibe知识大赏｜1块钱从公元元年存到今天，硬币比260亿个太阳还重？",
+     "title": "Vibe知识大赏｜花 1 块钱能买什么？现在 1 块钱能买一根棒棒糖，爷爷小时候能买一斤米",
      "published_at": "2026-12-03",
-     "views": 909,
+     "views": 910,
      "likes": 18,
      "comments": 6,
      "favorites": 0,
@@ -1423,9 +1478,9 @@
      "url": "https://www.kuaishou.com/short-video/3x8ghyr9pjzfi6i"
     },
     {
-     "title": "Vibe知识大赏｜一枚硬币沉到海底，指甲盖上压着一辆车？再往下挖到地心呢",
+     "title": "Vibe知识大赏｜为什么硬币掉进水里永远是反面朝上？硬币落水时翻转了 180 度？",
      "published_at": "2026-12-03",
-     "views": 1054,
+     "views": 1059,
      "likes": 19,
      "comments": 2,
      "favorites": 2,
@@ -1434,20 +1489,20 @@
      "url": "https://www.kuaishou.com/short-video/3xyyzecgg6ks5wa"
     },
     {
-     "title": "Vibe知识大赏｜把你一辈子的头发接起来，能从北京拉到上海？",
+     "title": "Vibe知识大赏｜一根头发能吊起 100 克？一根头发的承重相当于一根钢丝",
      "published_at": "2026-12-02",
-     "views": 1076,
+     "views": 1084,
      "likes": 17,
      "comments": 1,
      "favorites": 3,
-     "completion_rate": 0.007,
+     "completion_rate": 0.008,
      "id": "3xeh6krntbuurym",
      "url": "https://www.kuaishou.com/short-video/3xeh6krntbuurym"
     },
     {
-     "title": "Vibe知识大赏｜海里的病毒排成一排，能排出银河系吗？",
+     "title": "Vibe知识大赏｜一个病毒只有头发丝的千分之一？病毒小到看不见，一个感冒病毒能感染全身",
      "published_at": "2026-12-02",
-     "views": 1012,
+     "views": 1014,
      "likes": 18,
      "comments": 1,
      "favorites": 0,
@@ -1456,9 +1511,9 @@
      "url": "https://www.kuaishou.com/short-video/3xqkegi3agvzmcm"
     },
     {
-     "title": "Vibe知识大赏｜你的心脏一辈子泵出的血，能灌满多少个泳池？",
-     "published_at": "2026-12-02",
-     "views": 1388,
+     "title": "Vibe知识大赏｜你的心脏一辈子要跳 30 亿次？跳动的力量能把血喷到 10 米外",
+     "published_at": "2026-12-01",
+     "views": 1397,
      "likes": 26,
      "comments": 3,
      "favorites": 8,
@@ -1467,20 +1522,20 @@
      "url": "https://www.kuaishou.com/short-video/3xa6iuym3jcu34e"
     },
     {
-     "title": "Vibe知识大赏｜如果地球只有一粒胡椒大，银河系有多大？",
+     "title": "Vibe知识大赏｜为什么胡椒会让人打喷嚏？胡椒刺激鼻子，喷嚏速度比高铁还快",
      "published_at": "2026-12-01",
-     "views": 1132,
+     "views": 1140,
      "likes": 22,
      "comments": 2,
      "favorites": 2,
-     "completion_rate": 0.008,
+     "completion_rate": 0.009,
      "id": "3xjjhi4c3nxbdge",
      "url": "https://www.kuaishou.com/short-video/3xjjhi4c3nxbdge"
     },
     {
-     "title": "Vibe知识大赏｜太阳1秒放出的能量，够全人类用60万年？",
+     "title": "Vibe知识大赏｜太阳表面有 5000℃，人类的飞行器怎么还没被烤化？太阳表面温度高达 6000℃",
      "published_at": "2026-12-01",
-     "views": 984,
+     "views": 985,
      "likes": 24,
      "comments": 2,
      "favorites": 0,
@@ -1489,9 +1544,9 @@
      "url": "https://www.kuaishou.com/short-video/3xru2z72kejmrck"
     },
     {
-     "title": "Vibe知识大赏｜地球上有多少只蚂蚁？算出来比银河系的星星还多",
-     "published_at": "2026-12-01",
-     "views": 1059,
+     "title": "Vibe知识大赏｜一只蚂蚁能举起比自己重 50 倍的东西？蚂蚁的肌肉是按比例算的",
+     "published_at": "2026-11-30",
+     "views": 1060,
      "likes": 14,
      "comments": 5,
      "favorites": 0,
@@ -1500,9 +1555,9 @@
      "url": "https://www.kuaishou.com/short-video/3xdjxbmr7m2zxqy"
     },
     {
-     "title": "Vibe知识大赏｜一块方糖大小的中子星，比全人类加起来还重？",
+     "title": "Vibe知识大赏｜一勺中子星比一座山还重？中子星每立方厘米 10 亿吨",
      "published_at": "2026-11-30",
-     "views": 1107,
+     "views": 1111,
      "likes": 18,
      "comments": 2,
      "favorites": 2,
@@ -1511,9 +1566,9 @@
      "url": "https://www.kuaishou.com/short-video/3xkavd9pkqt6nvs"
     },
     {
-     "title": "#开学季 #老铁成人学堂 罗斯福炉边谈话",
+     "title": "Vibe知识大赏｜为什么罗斯福说“我们唯一要恐惧的是恐惧本身”？这句话出自 1933 年就职演说",
      "published_at": "2026-11-30",
-     "views": 1052,
+     "views": 1055,
      "likes": 27,
      "comments": 3,
      "favorites": 0,
@@ -1522,9 +1577,9 @@
      "url": "https://www.kuaishou.com/short-video/3xyxi2t3xi3smy4"
     },
     {
-     "title": "Vibe知识大赏｜1万亿秒有多久？倒回去已经是冰河时代",
+     "title": "Vibe知识大赏｜一秒一个数字数到 1 万亿，要 3 万年？1 万亿秒等于 31709 年",
      "published_at": "2026-11-30",
-     "views": 1084,
+     "views": 1090,
      "likes": 22,
      "comments": 2,
      "favorites": 2,
@@ -1533,9 +1588,9 @@
      "url": "https://www.kuaishou.com/short-video/3xm6s5zg4d5y9b9"
     },
     {
-     "title": "Vibe知识大赏｜把你全身的DNA拉直，能一路拉到冥王星？",
-     "published_at": "2026-11-30",
-     "views": 218,
+     "title": "Vibe知识大赏｜你身体里的 DNA 连起来能绕地球 70 圈？每个细胞有 2 米 DNA",
+     "published_at": "2026-11-29",
+     "views": 219,
      "likes": 17,
      "comments": 1,
      "favorites": 0,
@@ -1544,9 +1599,9 @@
      "url": "https://www.kuaishou.com/short-video/3x7c3ntmnaz2rue"
     },
     {
-     "title": "Vibe知识大赏｜把一滴水放大4万亿倍，最后看到了什么？",
+     "title": "Vibe知识大赏｜一滴水能装多少微生物？一滴水里有上百万个微生物",
      "published_at": "2026-11-29",
-     "views": 1140,
+     "views": 1142,
      "likes": 25,
      "comments": 3,
      "favorites": 1,
@@ -1555,9 +1610,9 @@
      "url": "https://www.kuaishou.com/short-video/3x9vti726wn5ks4"
     },
     {
-     "title": "Vibe知识大赏｜一个细菌不停分裂，44小时后比地球还重？",
+     "title": "Vibe知识大赏｜细菌只有头发丝的千分之一？细菌每 20 分钟分裂一次",
      "published_at": "2026-11-29",
-     "views": 1180,
+     "views": 1183,
      "likes": 30,
      "comments": 3,
      "favorites": 1,
@@ -1566,9 +1621,9 @@
      "url": "https://www.kuaishou.com/short-video/3xs92ynuca7x2as"
     },
     {
-     "title": "比哥伦布早87年！郑和船队到底走了多远",
+     "title": "Vibe知识大赏｜郑和下西洋的船比哥伦布的大 10 倍？宝船长 150 米",
      "published_at": "2026-11-29",
-     "views": 1002,
+     "views": 1005,
      "likes": 22,
      "comments": 3,
      "favorites": 4,
@@ -1577,9 +1632,9 @@
      "url": "https://www.kuaishou.com/short-video/3x4q3wzybd7969c"
     },
     {
-     "title": "烟花的颜色是谁染上去的？3分钟看懂焰色试验",
-     "published_at": "2026-11-29",
-     "views": 1489,
+     "title": "Vibe知识大赏｜古人是怎么看烟花的？烟花一千年前的唐朝就有",
+     "published_at": "2026-11-28",
+     "views": 1492,
      "likes": 64,
      "comments": 3,
      "favorites": 11,
@@ -1588,9 +1643,9 @@
      "url": "https://www.kuaishou.com/short-video/3xcjc4536cv8cx2"
     },
     {
-     "title": "Vibe知识大赏｜你随手洗的一副牌，可能是人类史上第一次？",
-     "published_at": "2026-11-29",
-     "views": 1170,
+     "title": "Vibe知识大赏｜一副扑克牌只有 54 张，却能洗出比宇宙原子还多的组合？",
+     "published_at": "2026-11-28",
+     "views": 1173,
      "likes": 28,
      "comments": 2,
      "favorites": 2,
@@ -1599,9 +1654,9 @@
      "url": "https://www.kuaishou.com/short-video/3xtxyehwub9vqai"
     },
     {
-     "title": "Vibe知识大赏｜光跑一整天，才追上一个人造物？",
+     "title": "Vibe知识大赏｜光跑一整天能跑多远？光一天能绕地球 7 圈半",
      "published_at": "2026-11-28",
-     "views": 2347,
+     "views": 2355,
      "likes": 50,
      "comments": 3,
      "favorites": 10,
@@ -1610,9 +1665,9 @@
      "url": "https://www.kuaishou.com/short-video/3xzcp7w6x9sja39"
     },
     {
-     "title": "把一天过得松一点，连空气都显得温柔些 #vibe知识大赏 #勾股定理",
+     "title": "Vibe知识大赏｜想把一天过得松一点？这 4 句建议能让人卸下 90% 的压力",
      "published_at": "2026-11-28",
-     "views": 1385,
+     "views": 1386,
      "likes": 37,
      "comments": 6,
      "favorites": 4,
@@ -1621,10 +1676,10 @@
      "url": "https://www.kuaishou.com/short-video/3xq2w8hw4u4xugg"
     },
     {
-     "title": "什么是化合价？ #vibe知识大赏 #claude",
+     "title": "Vibe知识大赏｜什么是化合价？元素之间牵手的数量，决定它们能组成什么",
      "published_at": "2026-11-28",
-     "views": 68388,
-     "likes": 1437,
+     "views": 68000,
+     "likes": 1438,
      "comments": 54,
      "favorites": 404,
      "completion_rate": 0.008,
@@ -1632,9 +1687,9 @@
      "url": "https://www.kuaishou.com/short-video/3xqav7k3iq6adku"
     },
     {
-     "title": "你身边有没有嘴替？你不敢说的话，他全替你说了",
+     "title": "你最需要一个嘴替的瞬间：明明很生气，却只能说一句“没事”",
      "published_at": "2026-11-28",
-     "views": 382,
+     "views": 383,
      "likes": 21,
      "comments": 2,
      "favorites": 3,
@@ -1643,9 +1698,9 @@
      "url": "https://www.kuaishou.com/short-video/3xzg3bgvqmhu4em"
     },
     {
-     "title": "你身边有没有卷王？永远最后下班，周末还在考证",
-     "published_at": "2026-11-28",
-     "views": 400,
+     "title": "“卷王”最崩溃的瞬间",
+     "published_at": "2026-11-27",
+     "views": 401,
      "likes": 20,
      "comments": 7,
      "favorites": 2,
@@ -1654,9 +1709,9 @@
      "url": "https://www.kuaishou.com/short-video/3xzx79ka5zxhgm2"
     },
     {
-     "title": "社恐的日常：电梯偶遇只想隐身，外卖永远放门口",
+     "title": "社恐最后的“底线”：我可以不说话，但不能让我开口",
      "published_at": "2026-11-27",
-     "views": 2053,
+     "views": 2057,
      "likes": 54,
      "comments": 3,
      "favorites": 5,
@@ -1665,9 +1720,9 @@
      "url": "https://www.kuaishou.com/short-video/3x2jhg3z3j2tzuq"
     },
     {
-     "title": "你身边有没有显眼包？年会C位、群里刷屏、合照抢镜",
+     "title": "“显眼包”最想红的瞬间",
      "published_at": "2026-11-27",
-     "views": 1855,
+     "views": 1856,
      "likes": 43,
      "comments": 3,
      "favorites": 4,
@@ -1676,8 +1731,8 @@
      "url": "https://www.kuaishou.com/short-video/3xqfsjdfbe5fx8s"
     },
     {
-     "title": "一句话想三天？什么都没做，却累坏了",
-     "published_at": "2026-11-27",
+     "title": "一句话我能想三天：你怎么回“哦”是什么意思",
+     "published_at": "2026-11-26",
      "views": 1860,
      "likes": 55,
      "comments": 3,
@@ -1687,9 +1742,9 @@
      "url": "https://www.kuaishou.com/short-video/3xfvvx65bidsene"
     },
     {
-     "title": "你是不是也已读不回？消息秒读，回复在梦里",
+     "title": "已读不回，是成年人的无声拒绝",
      "published_at": "2026-11-26",
-     "views": 16565,
+     "views": 16000,
      "likes": 217,
      "comments": 6,
      "favorites": 18,
@@ -1698,7 +1753,7 @@
      "url": "https://www.kuaishou.com/short-video/3xc37ij5s6jk6kq"
     },
     {
-     "title": "凌晨三点你是不是还没睡？白天累成狗，深夜突然精神",
+     "title": "凌晨三点还睡不着的人，这两句话可以救你",
      "published_at": "2026-11-26",
      "views": 1548,
      "likes": 41,
@@ -1709,9 +1764,9 @@
      "url": "https://www.kuaishou.com/short-video/3xniy3mag7ep4eq"
     },
     {
-     "title": "你是不是也是讨好型人格？嘴上说好的，心里累到崩溃",
-     "published_at": "2026-11-26",
-     "views": 1200,
+     "title": "讨好型人格最想扔掉的东西",
+     "published_at": "2026-11-25",
+     "views": 1203,
      "likes": 46,
      "comments": 3,
      "favorites": 3,
@@ -1720,7 +1775,7 @@
      "url": "https://www.kuaishou.com/short-video/3xsmdbuc42uungm"
     },
     {
-     "title": "你身边有没有领头羊？有事第一个上，有锅第一个背",
+     "title": "领头羊为什么不敢让别人帮忙：因为怕失控",
      "published_at": "2026-11-25",
      "views": 1753,
      "likes": 46,
@@ -1731,9 +1786,9 @@
      "url": "https://www.kuaishou.com/short-video/3xind3n2q7shwy6"
     },
     {
-     "title": "你身边有没有千里马？活全是TA干的，功劳全是别人的",
+     "title": "千里马最在意的一句话",
      "published_at": "2026-11-25",
-     "views": 1283,
+     "views": 1284,
      "likes": 35,
      "comments": 3,
      "favorites": 4,
@@ -1742,8 +1797,8 @@
      "url": "https://www.kuaishou.com/short-video/3xvaxpxv5ehcexy"
     },
     {
-     "title": "实验室闹鬼，真相竟是一台排风扇？",
-     "published_at": "2026-11-25",
+     "title": "Vibe知识大赏｜实验室闹鬼？凌晨两点的实验室突然传来歌声…",
+     "published_at": "2026-11-24",
      "views": 25,
      "likes": 4,
      "comments": 5,
@@ -1751,8 +1806,8 @@
      "url": "https://www.kuaishou.com/short-video/3xtdz8x8c8xae4s"
     },
     {
-     "title": "你身边有没有孔雀？逮着机会就开屏，朋友圈永远完美",
-     "published_at": "2026-11-25",
+     "title": "孔雀开屏，不是在炫耀，是在选对象",
+     "published_at": "2026-11-24",
      "views": 1366,
      "likes": 48,
      "comments": 2,
@@ -1762,9 +1817,9 @@
      "url": "https://www.kuaishou.com/short-video/3xxjt2cegz4cjru"
     },
     {
-     "title": "Vibe知识大赏｜一张纸对折42次，能有多厚？",
-     "published_at": "2026-11-25",
-     "views": 1209,
+     "title": "Vibe知识大赏｜一张纸对折 42 次，能到月球？一张纸对折 42 次，真的能到月球",
+     "published_at": "2026-11-24",
+     "views": 1210,
      "likes": 36,
      "comments": 5,
      "favorites": 1,
@@ -1773,9 +1828,9 @@
      "url": "https://www.kuaishou.com/short-video/3xup6hxnpsyzpic"
     },
     {
-     "title": "你身边有没有鸵鸟？问题一来，头往沙里一埋",
+     "title": "鸵鸟遇到危险为什么把头埋进沙子？原来它根本不是在躲",
      "published_at": "2026-11-24",
-     "views": 1316,
+     "views": 1317,
      "likes": 33,
      "comments": 5,
      "favorites": 3,
@@ -1784,7 +1839,7 @@
      "url": "https://www.kuaishou.com/short-video/3xyjt4sdjd9fcim"
     },
     {
-     "title": "你身边有没有狐假虎威？开口闭口「我老大说」，靠山一走啥也不是",
+     "title": "狐假虎威，靠的是什么？狐狸借了老虎的名头",
      "published_at": "2026-11-24",
      "views": 2041,
      "likes": 52,
@@ -1795,9 +1850,9 @@
      "url": "https://www.kuaishou.com/short-video/3xtmik9992vx5ka"
     },
     {
-     "title": "你身边有没有白眼狼？你帮TA时叫你亲哥，你求TA时翻白眼",
-     "published_at": "2026-11-24",
-     "views": 1747,
+     "title": "白眼狼为什么让人寒心：它不是不懂感恩，是不愿感恩",
+     "published_at": "2026-11-23",
+     "views": 1748,
      "likes": 45,
      "comments": 5,
      "favorites": 1,
@@ -1806,9 +1861,9 @@
      "url": "https://www.kuaishou.com/short-video/3xzifvmtxr6n7zk"
     },
     {
-     "title": "你身边有没有纸老虎？嗓门最大，一阵风就吹跑了",
+     "title": "纸老虎到底怕什么？戳破它只需要一句话",
      "published_at": "2026-11-23",
-     "views": 1813,
+     "views": 1814,
      "likes": 54,
      "comments": 5,
      "favorites": 2,
@@ -1817,9 +1872,9 @@
      "url": "https://www.kuaishou.com/short-video/3x4qjgkjdn4x7va"
     },
     {
-     "title": "你身边有没有变色龙？见老虎变橙色，见兔子变白色",
+     "title": "变色龙变色不是为了伪装？它变色是为了调节体温",
      "published_at": "2026-11-23",
-     "views": 1225,
+     "views": 1226,
      "likes": 37,
      "comments": 2,
      "favorites": 3,
@@ -1828,9 +1883,9 @@
      "url": "https://www.kuaishou.com/short-video/3x8q65mcxzr4kwm"
     },
     {
-     "title": "你身边有没有铁公鸡？一到买单就消失，AA算到小数点",
-     "published_at": "2026-11-23",
-     "views": 1291,
+     "title": "铁公鸡一毛不拔的背后：他不是抠，是害怕失去",
+     "published_at": "2026-11-22",
+     "views": 1292,
      "likes": 35,
      "comments": 3,
      "favorites": 0,
@@ -1839,9 +1894,9 @@
      "url": "https://www.kuaishou.com/short-video/3x4xp8r326ikcmg"
     },
     {
-     "title": "你身边有没有刺猬？越想靠近，TA扎得越狠",
+     "title": "刺猬为什么浑身是刺？它不是不想亲近，是怕受伤",
      "published_at": "2026-11-22",
-     "views": 1288,
+     "views": 1289,
      "likes": 44,
      "comments": 4,
      "favorites": 0,
@@ -1850,9 +1905,9 @@
      "url": "https://www.kuaishou.com/short-video/3xhjykiztkq77da"
     },
     {
-     "title": "你身边有没有井底之蛙？只信自己看到的，别人说什么都不听",
+     "title": "井底之蛙看到的天有多大？它以为世界只有井口那么大",
      "published_at": "2026-11-22",
-     "views": 1458,
+     "views": 1460,
      "likes": 45,
      "comments": 5,
      "favorites": 6,
@@ -1861,9 +1916,9 @@
      "url": "https://www.kuaishou.com/short-video/3x329id86cunp5e"
     },
     {
-     "title": "你是不是替罪羊？别人闯的祸，锅全甩给你",
-     "published_at": "2026-11-22",
-     "views": 2341,
+     "title": "替罪羊最委屈的一刻：明明不是我的错，却要我来背",
+     "published_at": "2026-11-21",
+     "views": 2343,
      "likes": 92,
      "comments": 6,
      "favorites": 7,
@@ -1872,9 +1927,9 @@
      "url": "https://www.kuaishou.com/short-video/3xnqfjsjrctqg6m"
     },
     {
-     "title": "你身边有没有墙头草？你说东TA往东，他说西TA往西",
+     "title": "墙头草为什么总在摇摆？它不是没主见，是怕站错队",
      "published_at": "2026-11-21",
-     "views": 2873,
+     "views": 2878,
      "likes": 62,
      "comments": 3,
      "favorites": 6,
@@ -1883,9 +1938,9 @@
      "url": "https://www.kuaishou.com/short-video/3x8e7996nat2icq"
     },
     {
-     "title": "你是不是那头老黄牛？活全是你干，奖全是别人领",
+     "title": "老黄牛为什么不喊累？它把所有的苦都咽进了肚子里",
      "published_at": "2026-11-21",
-     "views": 8496,
+     "views": 8498,
      "likes": 79,
      "comments": 14,
      "favorites": 6,
@@ -1894,9 +1949,9 @@
      "url": "https://www.kuaishou.com/short-video/3xia3cjm26jnxaa"
     },
     {
-     "title": "你身边有没有笑面虎？当面夸你最棒，转身就捅你一刀",
-     "published_at": "2026-11-21",
-     "views": 4892,
+     "title": "笑面虎最可怕的一句话：表面笑嘻嘻，心里全是算计",
+     "published_at": "2026-11-20",
+     "views": 4910,
      "likes": 161,
      "comments": 9,
      "favorites": 8,
@@ -1905,9 +1960,9 @@
      "url": "https://www.kuaishou.com/short-video/3xcadtwbaberbcu"
     },
     {
-     "title": "枪打出头鸟？可总得有人第一个飞",
-     "published_at": "2026-11-21",
-     "views": 118698,
+     "title": "枪打出头鸟，到底打的是谁？出头的人，往往先被盯上",
+     "published_at": "2026-11-20",
+     "views": 118000,
      "likes": 576,
      "comments": 5,
      "favorites": 62,
@@ -1916,9 +1971,9 @@
      "url": "https://www.kuaishou.com/short-video/3x7gyi6cfxta42w"
     },
     {
-     "title": "你的TA是不是画饼型？",
-     "published_at": "2026-11-21",
-     "views": 94649,
+     "title": "“画饼型”领导最爱说的一句话",
+     "published_at": "2026-11-20",
+     "views": 94000,
      "likes": 555,
      "comments": 11,
      "favorites": 36,
@@ -1927,9 +1982,9 @@
      "url": "https://www.kuaishou.com/short-video/3xzccpz8dnxg2as"
     },
     {
-     "title": "你的TA是不是双标？",
+     "title": "双标的人，到底有多双标？对自己宽容，对别人苛刻",
      "published_at": "2026-11-19",
-     "views": 1862,
+     "views": 1863,
      "likes": 110,
      "comments": 6,
      "favorites": 5,
@@ -1938,9 +1993,9 @@
      "url": "https://www.kuaishou.com/short-video/3xb2zdjisjyyu2u"
     },
     {
-     "title": "什么人最容易被欺负？十种人，你占了几条",
+     "title": "什么人最容易被欺负？越是好说话，越容易被拿捏",
      "published_at": "2026-11-18",
-     "views": 1169,
+     "views": 1170,
      "likes": 69,
      "comments": 6,
      "favorites": 5,
@@ -1949,10 +2004,10 @@
      "url": "https://www.kuaishou.com/short-video/3xeqr7qhs5zdq9c"
     },
     {
-     "title": "你的TA是不是作精？",
-     "published_at": "2026-11-17",
-     "views": 4907,
-     "likes": 164,
+     "title": "作精的最高境界：作到最后，所有人都围着她转",
+     "published_at": "2026-11-16",
+     "views": 4912,
+     "likes": 165,
      "comments": 13,
      "favorites": 19,
      "completion_rate": 0.157,
@@ -1960,9 +2015,9 @@
      "url": "https://www.kuaishou.com/short-video/3xkxhr2cxybm3pu"
     },
     {
-     "title": "你的TA是不是醋精？",
+     "title": "醋精发作时的一句话",
      "published_at": "2026-11-16",
-     "views": 3498,
+     "views": 3500,
      "likes": 106,
      "comments": 8,
      "favorites": 7,
@@ -1971,9 +2026,9 @@
      "url": "https://www.kuaishou.com/short-video/3xy7jx9qv6dywwy"
     },
     {
-     "title": "你是不是总说“都行”“没关系”？ (讨好型)",
+     "title": "讨好型人格的口头禅：“都行”，其实什么都不行",
      "published_at": "2026-11-15",
-     "views": 3049,
+     "views": 3051,
      "likes": 135,
      "comments": 15,
      "favorites": 14,
@@ -1982,10 +2037,10 @@
      "url": "https://www.kuaishou.com/short-video/3x3xhm3kz92kdg6"
     },
     {
-     "title": "消息发出去就盯着“未读” (安全感)",
+     "title": "安全感到底从哪来？不是别人给的，是自己长出来的",
      "published_at": "2026-11-14",
-     "views": 3296,
-     "likes": 148,
+     "views": 3299,
+     "likes": 147,
      "comments": 26,
      "favorites": 14,
      "completion_rate": 0.084,
@@ -1993,9 +2048,9 @@
      "url": "https://www.kuaishou.com/short-video/3xe4zswacxa3dhu"
     },
     {
-     "title": "你的TA，是不是回避型？",
+     "title": "回避型依恋的人，到底在怕什么？",
      "published_at": "2026-11-14",
-     "views": 4735,
+     "views": 4737,
      "likes": 227,
      "comments": 17,
      "favorites": 20,
@@ -2004,9 +2059,9 @@
      "url": "https://www.kuaishou.com/short-video/3xyftbc7ypzp5hi"
     },
     {
-     "title": "你的TA，是不是粘人精？",
-     "published_at": "2026-11-14",
-     "views": 3551,
+     "title": "粘人精最怕的一句话：你别管我",
+     "published_at": "2026-11-13",
+     "views": 3554,
      "likes": 105,
      "comments": 18,
      "favorites": 18,
@@ -2015,9 +2070,9 @@
      "url": "https://www.kuaishou.com/short-video/3xjzedcittpzde2"
     },
     {
-     "title": "你的TA，是不是嘴硬心软？",
-     "published_at": "2026-11-14",
-     "views": 14458,
+     "title": "嘴硬心软的人，说的都是反话",
+     "published_at": "2026-11-13",
+     "views": 14000,
      "likes": 547,
      "comments": 22,
      "favorites": 91,
@@ -2026,9 +2081,9 @@
      "url": "https://www.kuaishou.com/short-video/3xptqkdcmc6ivrk"
     },
     {
-     "title": "测一测，你是不是恋爱脑？",
+     "title": "恋爱脑最上头的一瞬间",
      "published_at": "2026-11-13",
-     "views": 4513,
+     "views": 4517,
      "likes": 131,
      "comments": 14,
      "favorites": 24,
@@ -2037,9 +2092,9 @@
      "url": "https://www.kuaishou.com/short-video/3xm6j8zavwj7qa2"
     },
     {
-     "title": "你的TA，会冷暴力吗？",
-     "published_at": "2026-11-13",
-     "views": 21433,
+     "title": "冷暴力，比吵架更伤人",
+     "published_at": "2026-11-12",
+     "views": 21000,
      "likes": 535,
      "comments": 22,
      "favorites": 116,
@@ -2048,9 +2103,9 @@
      "url": "https://www.kuaishou.com/short-video/3xq97b7uip5ku8i"
     },
     {
-     "title": "你的TA，占有欲强吗？",
+     "title": "占有欲太强，是爱还是控制？",
      "published_at": "2026-11-12",
-     "views": 53032,
+     "views": 53000,
      "likes": 2242,
      "comments": 90,
      "favorites": 480,
@@ -2059,9 +2114,9 @@
      "url": "https://www.kuaishou.com/short-video/3x2uq265ycmjjbk"
     },
     {
-     "title": "属猪的人，福气满满 (生肖图鉴｜猪)",
+     "title": "Vibe知识大赏｜属猪的人，这一句话你爱听吗",
      "published_at": "2026-11-12",
-     "views": 7371,
+     "views": 7374,
      "likes": 140,
      "comments": 26,
      "favorites": 77,
@@ -2070,9 +2125,9 @@
      "url": "https://www.kuaishou.com/short-video/3xqyk34967vqpfk"
     },
     {
-     "title": "属牛的人，牛气冲天 (生肖图鉴｜牛)",
+     "title": "Vibe知识大赏｜属牛的人，这一句话你爱听吗",
      "published_at": "2026-11-12",
-     "views": 5657,
+     "views": 5658,
      "likes": 91,
      "comments": 13,
      "favorites": 53,
@@ -2081,9 +2136,9 @@
      "url": "https://www.kuaishou.com/short-video/3xxc47gsacbvhvk"
     },
     {
-     "title": "属牛的人，牛气冲天 (生肖图鉴｜牛)",
-     "published_at": "2026-11-12",
-     "views": 11184,
+     "title": "Vibe知识大赏｜属牛的人，这一句话你爱听吗",
+     "published_at": "2026-11-11",
+     "views": 11000,
      "likes": 127,
      "comments": 22,
      "favorites": 55,
@@ -2092,9 +2147,9 @@
      "url": "https://www.kuaishou.com/short-video/3xakwzazk9bsuik"
     },
     {
-     "title": "属鼠的人，机灵过人 (生肖图鉴｜鼠)",
-     "published_at": "2026-11-12",
-     "views": 11782,
+     "title": "Vibe知识大赏｜属鼠的人，这一句话你爱听吗",
+     "published_at": "2026-11-11",
+     "views": 11000,
      "likes": 173,
      "comments": 8,
      "favorites": 76,
@@ -2103,9 +2158,9 @@
      "url": "https://www.kuaishou.com/short-video/3x24ygp7n85s7sk"
     },
     {
-     "title": "光棍节快乐！一个人，也要闪闪发光",
+     "title": "光棍节的遗憾，是没能跟喜欢的人表白？",
      "published_at": "2026-11-11",
-     "views": 9899,
+     "views": 9900,
      "likes": 202,
      "comments": 33,
      "favorites": 46,
@@ -2114,9 +2169,9 @@
      "url": "https://www.kuaishou.com/short-video/3xin6qstayu39q2"
     },
     {
-     "title": "属鸡的人，一鸣惊人 (生肖图鉴｜鸡)",
+     "title": "Vibe知识大赏｜属鸡的人，这一句话你爱听吗",
      "published_at": "2026-11-11",
-     "views": 54633,
+     "views": 54000,
      "likes": 1239,
      "comments": 185,
      "favorites": 780,
@@ -2125,9 +2180,9 @@
      "url": "https://www.kuaishou.com/short-video/3x3q9vhdbetpmhe"
     },
     {
-     "title": "属猴的人，聪明绝顶 (生肖图鉴｜猴)",
-     "published_at": "2026-11-11",
-     "views": 13518,
+     "title": "Vibe知识大赏｜属猴的人，这一句话你爱听吗",
+     "published_at": "2026-11-10",
+     "views": 13000,
      "likes": 451,
      "comments": 93,
      "favorites": 311,
@@ -2136,9 +2191,9 @@
      "url": "https://www.kuaishou.com/short-video/3x6nhdx2tnz3sim"
     },
     {
-     "title": "生肖图鉴｜兔",
+     "title": "Vibe知识大赏｜属兔的人，这一句话你爱听吗",
      "published_at": "2026-11-10",
-     "views": 12050,
+     "views": 12000,
      "likes": 246,
      "comments": 35,
      "favorites": 99,
@@ -2147,9 +2202,9 @@
      "url": "https://www.kuaishou.com/short-video/3xsjpdan895472e"
     },
     {
-     "title": "生肖图鉴｜羊",
+     "title": "Vibe知识大赏｜属羊的人，这一句话你爱听吗",
      "published_at": "2026-11-10",
-     "views": 33231,
+     "views": 33000,
      "likes": 1099,
      "comments": 130,
      "favorites": 469,
@@ -2158,9 +2213,9 @@
      "url": "https://www.kuaishou.com/short-video/3x4rp3m27cdiyhg"
     },
     {
-     "title": "生肖图鉴｜狗",
+     "title": "Vibe知识大赏｜属狗的人，这一句话你爱听吗",
      "published_at": "2026-11-10",
-     "views": 13320,
+     "views": 13000,
      "likes": 280,
      "comments": 29,
      "favorites": 223,
@@ -2169,9 +2224,9 @@
      "url": "https://www.kuaishou.com/short-video/3x4dv2kkm7wdmt4"
     },
     {
-     "title": "生肖图鉴｜虎",
-     "published_at": "2026-11-10",
-     "views": 20627,
+     "title": "Vibe知识大赏｜属虎的人，这一句话你爱听吗",
+     "published_at": "2026-11-09",
+     "views": 20000,
      "likes": 287,
      "comments": 38,
      "favorites": 131,
@@ -2180,9 +2235,9 @@
      "url": "https://www.kuaishou.com/short-video/3xbynmhj3w27yna"
     },
     {
-     "title": "生肖图鉴｜蛇",
+     "title": "Vibe知识大赏｜属蛇的人，这一句话你爱听吗",
      "published_at": "2026-11-09",
-     "views": 13833,
+     "views": 13000,
      "likes": 451,
      "comments": 41,
      "favorites": 203,
@@ -2191,9 +2246,9 @@
      "url": "https://www.kuaishou.com/short-video/3xd58igf95xtn7c"
     },
     {
-     "title": "生肖图鉴｜龙",
+     "title": "Vibe知识大赏｜属龙的人，这一句话你爱听吗",
      "published_at": "2026-11-09",
-     "views": 15731,
+     "views": 15000,
      "likes": 373,
      "comments": 32,
      "favorites": 147,
@@ -2202,10 +2257,10 @@
      "url": "https://www.kuaishou.com/short-video/3x23etxu9z6993q"
     },
     {
-     "title": "生肖图鉴｜马",
+     "title": "Vibe知识大赏｜属马的人，这一句话你爱听吗",
      "published_at": "2026-11-09",
-     "views": 33161,
-     "likes": 870,
+     "views": 33000,
+     "likes": 871,
      "comments": 80,
      "favorites": 383,
      "completion_rate": 0.205,
@@ -2213,9 +2268,9 @@
      "url": "https://www.kuaishou.com/short-video/3x9zf4p5dzyenpu"
     },
     {
-     "title": "天秤座谈恋爱是焦虑型？",
+     "title": "天秤座谈恋爱，最容易踩的坑是：太在意别人怎么看",
      "published_at": "2026-11-08",
-     "views": 12676,
+     "views": 12000,
      "likes": 397,
      "comments": 17,
      "favorites": 162,
@@ -2224,9 +2279,9 @@
      "url": "https://www.kuaishou.com/short-video/3xwh7ikgh3bqvvq"
     },
     {
-     "title": "人格大赏01｜INFP调停者",
+     "title": "INFP 的一生都在“想”，却很少“做”？",
      "published_at": "2026-11-08",
-     "views": 12172,
+     "views": 12000,
      "likes": 238,
      "comments": 20,
      "favorites": 74,
@@ -2235,9 +2290,9 @@
      "url": "https://www.kuaishou.com/short-video/3xs9kiapfgr22ny"
     },
     {
-     "title": "七宗罪｜其一·傲慢",
+     "title": "七宗罪：傲慢的人，最怕什么？",
      "published_at": "2026-11-08",
-     "views": 13821,
+     "views": 13000,
      "likes": 364,
      "comments": 26,
      "favorites": 115,
@@ -2246,9 +2301,9 @@
      "url": "https://www.kuaishou.com/short-video/3xykq4i8fsc9399"
     },
     {
-     "title": "塔罗图鉴｜X·命运之轮",
+     "title": "塔罗：命运之轮转到你这里，意味着什么？",
      "published_at": "2026-11-08",
-     "views": 13134,
+     "views": 13000,
      "likes": 211,
      "comments": 15,
      "favorites": 56,
@@ -2257,10 +2312,10 @@
      "url": "https://www.kuaishou.com/short-video/3xu4uv8iapbpmu4"
     },
     {
-     "title": "摩羯座：你还在睡懒觉，他已经到山腰了",
-     "published_at": "2026-11-08",
-     "views": 368754,
-     "likes": 12449,
+     "title": "Vibe知识大赏｜摩羯座的人，这一句话你爱听吗",
+     "published_at": "2026-11-07",
+     "views": 368000,
+     "likes": 12000,
      "comments": 442,
      "favorites": 2706,
      "completion_rate": 0.126,
@@ -2268,32 +2323,33 @@
      "url": "https://www.kuaishou.com/short-video/3x7bsbshdeteaxw"
     },
     {
-     "title": "金牛座：你催他十遍，他纹丝不动",
-     "published_at": "2026-11-08",
-     "views": 272538,
-     "likes": 11674,
-     "comments": 432,
+     "title": "Vibe知识大赏｜金牛座的人，这一句话你爱听吗",
+     "published_at": "2026-11-07",
+     "views": 273000,
+     "likes": 11000,
+     "comments": 433,
+     "shares": 2847,
      "favorites": 2784,
      "completion_rate": 0.202,
      "id": "3xbmcj45wa2jmjq",
      "url": "https://www.kuaishou.com/short-video/3xbmcj45wa2jmjq"
     },
     {
-     "title": "巨蟹座：出门十分钟，他就想回家",
-     "published_at": "2026-11-08",
-     "views": 168260,
+     "title": "Vibe知识大赏｜巨蟹座的人，这一句话你爱听吗",
+     "published_at": "2026-11-07",
+     "views": 168000,
      "likes": 7947,
-     "comments": 436,
+     "comments": 437,
      "favorites": 1961,
      "completion_rate": 0.204,
      "id": "3x9ppzrzg9vj7ge",
      "url": "https://www.kuaishou.com/short-video/3x9ppzrzg9vj7ge"
     },
     {
-     "title": "天蝎座：你踩过的线，他全都记得",
-     "published_at": "2026-11-08",
-     "views": 176120,
-     "likes": 11057,
+     "title": "Vibe知识大赏｜天蝎座的人，这一句话你爱听吗",
+     "published_at": "2026-11-07",
+     "views": 176000,
+     "likes": 11000,
      "comments": 499,
      "favorites": 2732,
      "completion_rate": 0.219,
@@ -2301,10 +2357,10 @@
      "url": "https://www.kuaishou.com/short-video/3xyv96wiig6mi56"
     },
     {
-     "title": "处女座：你觉得差不多，他觉得差很多",
-     "published_at": "2026-11-08",
-     "views": 138506,
-     "likes": 6263,
+     "title": "Vibe知识大赏｜处女座的人，这一句话你爱听吗",
+     "published_at": "2026-11-07",
+     "views": 139000,
+     "likes": 6264,
      "comments": 425,
      "favorites": 1933,
      "completion_rate": 0.194,
@@ -2312,10 +2368,10 @@
      "url": "https://www.kuaishou.com/short-video/3xxr37vkv257fri"
     },
     {
-     "title": "双子座：上一秒在笑，下一秒就换了频道",
+     "title": "Vibe知识大赏｜双子座的人，这一句话你爱听吗",
      "published_at": "2026-11-07",
-     "views": 165319,
-     "likes": 8547,
+     "views": 165000,
+     "likes": 8549,
      "comments": 610,
      "favorites": 2361,
      "completion_rate": 0.199,
@@ -2323,10 +2379,10 @@
      "url": "https://www.kuaishou.com/short-video/3xt93kvi8rp2p69"
     },
     {
-     "title": "双鱼座：你一个眼神，他脑补一部剧",
+     "title": "Vibe知识大赏｜双鱼座的人，这一句话你爱听吗",
      "published_at": "2026-11-07",
-     "views": 72763,
-     "likes": 2214,
+     "views": 72000,
+     "likes": 2216,
      "comments": 288,
      "favorites": 1039,
      "completion_rate": 0.149,
@@ -2334,10 +2390,10 @@
      "url": "https://www.kuaishou.com/short-video/3xvr6fj9ru2fxiq"
     },
     {
-     "title": "白羊座：有一种人，想到就冲",
+     "title": "Vibe知识大赏｜白羊座的人，这一句话你爱听吗",
      "published_at": "2026-11-07",
-     "views": 477021,
-     "likes": 17709,
+     "views": 477000,
+     "likes": 17000,
      "comments": 1469,
      "favorites": 4712,
      "completion_rate": 0.174,
@@ -2345,21 +2401,21 @@
      "url": "https://www.kuaishou.com/short-video/3x9bfd7kmj8pdnk"
     },
     {
-     "title": "狮子座 自信",
+     "title": "Vibe知识大赏｜狮子座的人，这一句话你爱听吗",
      "published_at": "2026-11-07",
-     "views": 233477,
-     "likes": 8734,
-     "comments": 741,
+     "views": 233000,
+     "likes": 8735,
+     "comments": 742,
      "favorites": 2765,
      "completion_rate": 0.164,
      "id": "3x27j3p84m6e7eu",
      "url": "https://www.kuaishou.com/short-video/3x27j3p84m6e7eu"
     },
     {
-     "title": "水瓶座，1月20日—2月18日，风象星座",
+     "title": "Vibe知识大赏｜水瓶座的人，这一句话你爱听吗",
      "published_at": "2026-11-07",
-     "views": 82169,
-     "likes": 2590,
+     "views": 82000,
+     "likes": 2592,
      "comments": 227,
      "favorites": 1161,
      "completion_rate": 0.152,
@@ -2367,10 +2423,10 @@
      "url": "https://www.kuaishou.com/short-video/3xqmiqk9a53q49u"
     },
     {
-     "title": "射手座：有一种人，永远在路上",
+     "title": "Vibe知识大赏｜射手座的人，这一句话你爱听吗",
      "published_at": "2026-11-07",
-     "views": 333844,
-     "likes": 15674,
+     "views": 333000,
+     "likes": 15000,
      "comments": 840,
      "favorites": 4424,
      "completion_rate": 0.193,
@@ -2402,7 +2458,7 @@
      "title": "Vibe知识大赏｜一张纸对折42次，能有多厚？",
      "url": "https://www.bilibili.com/video/BV1ey1Mz5EhQ/",
      "published_at": "2026-11-29",
-     "views": 81,
+     "views": 82,
      "likes": 0,
      "comments": 0,
      "shares": 0,
@@ -2417,7 +2473,7 @@
      "title": "Vibe知识大赏｜23个人里，有两人同一天生日的概率超过50%",
      "url": "https://www.bilibili.com/video/BV1qYyRz5Ei7/",
      "published_at": "2026-11-24",
-     "views": 98,
+     "views": 99,
      "likes": 1,
      "comments": 0,
      "shares": 0,
