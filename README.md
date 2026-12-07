@@ -14,15 +14,14 @@ Nova 云电脑 ──读创作者中心──▶ data/snapshots/日期.json ─�
 
 ## 上线步骤
 
-1. **给阿里云服务器读权限（仓库是私有的）**：以 root 身份运行 `ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519 -N ""`，然后把 `cat ~/.ssh/id_ed25519.pub` 的输出添加到仓库的 Settings → Deploy keys（不用勾选写权限）。
-2. **部署**（root）：
+1. **部署**（root）：
    ```bash
-   git clone git@github.com:yuhengluo01/creat-dashboard.git /var/www/creator-dashboard
+   git clone https://github.com/yuhengluo01/creat-dashboard.git /var/www/creator-dashboard
    bash /var/www/creator-dashboard/deploy/setup.sh 用户名 密码
    ```
    最后到阿里云安全组里放行 8088 端口。
-3. **把 `NOVA.md` 交给 Nova**，让 Nova 在云电脑上分别登录 7 个后台，并建立“每天纽约时间 8:00”的定时任务。
-4. 在 `config.json` 里把账号名改成你的真实昵称（可选，Nova 采集时也会写进去）。
+2. **把 `NOVA.md` 交给 Nova**，让 Nova 在云电脑上分别登录 7 个后台，并建立“每天纽约时间 8:00”的定时任务。
+3. 在 `config.json` 里把账号名改成你的真实昵称（可选，Nova 采集时也会写进去）。
 
 在 Nova 推送第一份真实快照之前，看板显示的都是**演示数据**（顶部有黄色提示条）。
 

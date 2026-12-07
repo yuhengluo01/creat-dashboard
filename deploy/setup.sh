@@ -4,7 +4,7 @@
 set -euo pipefail
 USER_NAME="${1:?用法: bash setup.sh 用户名 密码 [仓库地址]}"
 PASS="${2:?缺密码}"
-REPO="${3:-git@github.com:yuhengluo01/creat-dashboard.git}"
+REPO="${3:-https://github.com/yuhengluo01/creat-dashboard.git}"
 DIR=/var/www/creator-dashboard
 PORT="${PORT:-8088}"
 
