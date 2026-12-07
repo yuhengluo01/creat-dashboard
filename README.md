@@ -14,8 +14,13 @@ Nova 云电脑 ──读创作者中心──▶ data/snapshots/日期.json ─�
 
 ## 上线步骤
 
-1. **给阿里云服务器读权限（仓库是私有的）**：在服务器上运行 `ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519 -N ""`，然后把 `~/.ssh/id_ed25519.pub` 的内容添加到仓库的 Settings → Deploy keys（只读即可）。
-2. **部署**：在服务器上执行 `curl` 或 `scp` 拿到 `deploy/setup.sh`，然后运行 `sudo bash setup.sh 用户名 密码`。到阿里云安全组里放行 8088 端口。
+1. **给阿里云服务器读权限（仓库是私有的）**：以 root 身份运行 `ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519 -N ""`，然后把 `cat ~/.ssh/id_ed25519.pub` 的输出添加到仓库的 Settings → Deploy keys（不用勾选写权限）。
+2. **部署**（root）：
+   ```bash
+   git clone git@github.com:yuhengluo01/creator-dashboard.git /var/www/creator-dashboard
+   bash /var/www/creator-dashboard/deploy/setup.sh 用户名 密码
+   ```
+   最后到阿里云安全组里放行 8088 端口。
 3. **把 `NOVA.md` 交给 Nova**，让 Nova 在云电脑上分别登录 7 个后台，并建立“每天纽约时间 8:00”的定时任务。
 4. 在 `config.json` 里把账号名改成你的真实昵称（可选，Nova 采集时也会写进去）。
 

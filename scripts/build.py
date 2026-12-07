@@ -24,13 +24,39 @@ def load(path):
 
 
 def num(v):
+    """接受 12000 / "12,000" / "1.2万" / "3亿" / "1.2w"；读不懂的返回 None。"""
+    if v is None or isinstance(v, bool):
+        return None
+    if isinstance(v, (int, float)):
+        return int(v)
+    t = str(v).strip().replace(",", "").replace("，", "").replace("+", "")
+    mult = 1
+    for unit, m in (("亿", 10**8), ("万", 10**4), ("w", 10**4), ("W", 10**4), ("k", 10**3), ("K", 10**3)):
+        if t.endswith(unit):
+            t, mult = t[: -len(unit)], m
+            break
     try:
-        return int(v) if v is not None and v != "" else None
-    except (TypeError, ValueError):
-        try:
-            return int(float(v))
-        except (TypeError, ValueError):
-            return None
+        return int(round(float(t) * mult))
+    except ValueError:
+        return None
+
+
+def ratio(v):
+    """完播率统一成 0~1 的小数：0.32 / 32 / "32%" 都行。"""
+    if v is None or isinstance(v, bool):
+        return None
+    try:
+        x = float(str(v).strip().rstrip("%"))
+    except ValueError:
+        return None
+    return round(x / 100 if (x > 1 or str(v).strip().endswith("%")) else x, 4)
+
+
+def fnum(v):
+    try:
+        return round(float(str(v).strip().rstrip("s秒")), 1) if v is not None else None
+    except ValueError:
+        return None
 
 
 def norm_title(t):
@@ -42,6 +68,8 @@ def norm_title(t):
 def fmt(n):
     if n is None:
         return "—"
+    if abs(n) >= 10**8:
+        return f"{n / 10**8:.2f}亿"
     if abs(n) >= 10000:
         return f"{n / 10000:.1f}万"
     return f"{n:,}"
@@ -70,9 +98,17 @@ def main():
         return
 
     by_date = {s["date"]: {a["id"]: a for a in s.get("accounts", [])} for s in snaps}
+    known = {c["id"] for c in config["accounts"]}
+    for sn in snaps:
+        for x in sn.get("accounts", []):
+            if x.get("id") not in known:
+                print(f"⚠️ {sn['date']} 快照里有未知账号 id: {x.get('id')}（应为 config.json 里的 7 个之一）", file=sys.stderr)
     dates = [s["date"] for s in snaps]
     latest_date = dates[-1]
-    prev_date = dates[-2] if len(dates) > 1 else None
+    # “昨日涨幅”只和前一个自然日的快照比；中间漏采的日子不硬算
+    def day_before(d):
+        return (datetime.strptime(d, "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
+    prev_date = day_before(latest_date) if day_before(latest_date) in by_date else None
     latest = by_date[latest_date]
     prev = by_date.get(prev_date, {}) if prev_date else {}
     alerts_cfg = config.get("alerts", {})
@@ -88,24 +124,31 @@ def main():
             if a and a.get("status", "ok") == "ok" and num(a.get("followers")) is not None:
                 last_ok = (d, a)
                 break
-        src = cur if (cur and cur.get("status", "ok") == "ok") else (last_ok[1] if last_ok else (cur or {}))
-        p = prev.get(aid, {})
+        fresh = bool(cur and cur.get("status", "ok") == "ok")
+        src = cur if fresh else (last_ok[1] if last_ok else (cur or {}))
+        p = prev.get(aid, {}) if fresh else {}  # 今天没采到：不算涨跌，只显示旧数据
         followers = num(src.get("followers"))
         y = src.get("yesterday") or {}
         delta = num(y.get("new_followers_net"))
-        if delta is None and followers is not None and num(p.get("followers")) is not None:
+        if not fresh:
+            delta = None
+        elif delta is None and followers is not None and num(p.get("followers")) is not None:
             delta = followers - num(p["followers"])
 
         history = []
-        for d in dates:
+        for i, d in enumerate(dates):
             a = by_date[d].get(aid)
             if not a or a.get("status", "ok") != "ok":
                 continue
-            history.append({
-                "date": d,
-                "followers": num(a.get("followers")),
-                "views": num((a.get("yesterday") or {}).get("views")),
-            })
+            ay = a.get("yesterday") or {}
+            f = num(a.get("followers"))
+            net = num(ay.get("new_followers_net"))
+            # 没有平台给的净增时，只和“前一天”比，隔了几天的不算
+            if net is None and f is not None and day_before(d) in by_date:
+                pa = by_date[day_before(d)].get(aid) or {}
+                if pa.get("status", "ok") == "ok" and num(pa.get("followers")) is not None:
+                    net = f - num(pa.get("followers"))
+            history.append({"date": d, "followers": f, "views": num(ay.get("views")), "delta": net})
         # 没有平台给的“昨日播放”时，用作品播放增量补
         prev_works = {w.get("id"): w for w in (p.get("works") or [])}
         works_gain_total = 0
@@ -120,8 +163,8 @@ def main():
                 "title": w.get("title", ""),
                 "url": w.get("url"),
                 "published_at": w.get("published_at"),
-                "completion_rate": w.get("completion_rate"),
-                "avg_watch_seconds": w.get("avg_watch_seconds"),
+                "completion_rate": ratio(w.get("completion_rate")),
+                "avg_watch_seconds": fnum(w.get("avg_watch_seconds")),
                 "new_followers": num(w.get("new_followers")),
                 "extra": w.get("extra") or {},
                 "content_key": w.get("content_key") or norm_title(w.get("title")),
@@ -144,7 +187,8 @@ def main():
                         break
             works.append(item)
         all_works.extend(works)
-        if history and history[-1]["views"] is None and works_gain_total:
+        if (fresh and history and history[-1]["date"] == latest_date
+                and history[-1]["views"] is None and works_gain_total):
             history[-1]["views"] = works_gain_total
 
         accounts_out.append({
@@ -152,7 +196,7 @@ def main():
             "platform": cfg["platform"],
             "platform_name": PLATFORM_NAMES.get(cfg["platform"], cfg["platform"]),
             "name": src.get("name") or cfg["name"],
-            "status": (cur or {}).get("status", "missing" if not cur else "ok"),
+            "status": (cur.get("status", "ok") if cur else "missing"),
             "note": (cur or {}).get("note", ""),
             "data_date": last_ok[0] if last_ok else None,
             "followers": followers,
@@ -183,7 +227,8 @@ def main():
     cross.sort(key=lambda g: g["total_views"], reverse=True)
 
     total_followers = sum(a["followers"] or 0 for a in accounts_out)
-    deltas = [a["followers_delta"] for a in accounts_out if a["followers_delta"] is not None]
+    deltas = [a["followers_delta"] for a in accounts_out
+              if a["status"] == "ok" and a["followers_delta"] is not None]
     views_y = [a["history"][-1]["views"] for a in accounts_out
                if a["history"] and a["history"][-1]["date"] == latest_date and a["history"][-1]["views"] is not None]
 
@@ -220,7 +265,8 @@ def make_report(d, cfg):
     s = d["summary"]
     acc = {a["id"]: a for a in d["accounts"]}
     lines = [f"📊 创作者日报 · {d['latest_date']}", ""]
-    lines.append(f"总粉丝 {fmt(s['total_followers'])}（{signed(s['followers_delta'])}）"
+    lines.append(f"总粉丝 {fmt(s['total_followers'])}"
+                 + (f"（昨日 {signed(s['followers_delta'])}）" if s["followers_delta"] is not None else "")
                  + (f"，昨日总播放 {fmt(s['views_yesterday'])}" if s["views_yesterday"] else ""))
     lines.append("")
     lines.append("【各账号】")
@@ -229,11 +275,12 @@ def make_report(d, cfg):
             tag = {"login_expired": "⚠️ 登录失效，需要重新扫码", "missing": "⚠️ 今天没采到"}.get(a["status"], f"⚠️ {a['status']}")
             lines.append(f"· {a['name']}：{tag}{('（' + a['note'] + '）') if a['note'] else ''}")
             continue
-        v = a["history"][-1]["views"] if a["history"] else None
+        v = a["history"][-1]["views"] if a["history"] and a["history"][-1]["date"] == d["latest_date"] else None
         lines.append(f"· {a['name']}：粉丝 {fmt(a['followers'])}（{signed(a['followers_delta'])}）"
                      + (f"，播放 {fmt(v)}" if v is not None else ""))
 
-    works = [w for w in d["works"] if w["views_gain"] is not None]
+    ok_ids = {a["id"] for a in d["accounts"] if a["status"] == "ok"}
+    works = [w for w in d["works"] if w["account"] in ok_ids and w["views_gain"] and w["views_gain"] > 0]
     works.sort(key=lambda w: w["views_gain"], reverse=True)
     if works:
         lines += ["", "【昨日涨得最快】"]

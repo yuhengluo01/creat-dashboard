@@ -133,11 +133,14 @@ const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).
 const state = { metric:'followers', range:30, acc:'', sort:'published_at', shown:20, cross:0 };
 let D, colorOf = {}, nameOf = {}, trend, crossC;
 
-const fmt = n => n == null ? '—' : Math.abs(n) >= 1e4 ? (n/1e4).toFixed(n >= 1e6 ? 0 : 1) + '万' : n.toLocaleString('zh-CN');
+const fmt = n => { if (n == null || isNaN(n)) return '—'; const a = Math.abs(n);
+  return a >= 1e8 ? (n/1e8).toFixed(2) + '亿' : a >= 1e4 ? (n/1e4).toFixed(a >= 1e6 ? 0 : 1) + '万' : Math.round(n).toLocaleString('zh-CN'); };
+const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : null;
+const lastViews = a => { const h = a.history[a.history.length-1]; return h && h.date === D.latest_date ? h.views : null; };
 const signed = n => n == null ? '—' : (n > 0 ? '+' : '') + fmt(n);
 const cls = n => n == null || n === 0 ? 'flat' : n > 0 ? 'up' : 'down';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const pct = n => n == null ? null : (n <= 1 ? n*100 : n).toFixed(1) + '%';
+const pct = n => n == null || isNaN(n) ? null : (+n * 100).toFixed(1) + '%';
 
 fetch('data/dashboard.json?t=' + Date.now()).then(r => r.json()).then(d => { D = d; init(); })
   .catch(e => { document.getElementById('dataDate').textContent = '还没有数据：等 Nova 第一次采集后刷新'; });
@@ -183,7 +186,7 @@ function bindSeg(id, fn){
 
 function renderAccounts(){
   document.getElementById('accounts').innerHTML = D.accounts.map(a => {
-    const v = a.history.length ? a.history[a.history.length-1].views : null;
+    const v = lastViews(a);
     const warn = a.status === 'ok' ? '' : `<div class="warn">${a.status === 'login_expired' ? '登录失效 · 需扫码' : '今天没采到'}</div>`;
     return `<div class="card acc ${state.acc === a.id ? 'active' : ''}" data-id="${a.id}">
       <div class="top"><span class="dot" style="background:${css(colorOf[a.id])}"></span>${esc(a.platform_name)}</div>
@@ -202,10 +205,8 @@ function renderAccounts(){
 function trendSeries(){
   let dates = D.dates; if (state.range) dates = dates.slice(-state.range);
   const series = D.accounts.map(a => {
-    const map = {}; a.history.forEach((h,i) => {
-      let v = state.metric === 'followers' ? h.followers : state.metric === 'views' ? h.views
-        : (i > 0 && h.followers != null && a.history[i-1].followers != null ? h.followers - a.history[i-1].followers : null);
-      map[h.date] = v;
+    const map = {}; a.history.forEach(h => {
+      map[h.date] = state.metric === 'followers' ? h.followers : state.metric === 'views' ? h.views : h.delta;
     });
     return { id:a.id, name:a.name, data:dates.map(d => map[d] ?? null) };
   });
@@ -232,8 +233,8 @@ function renderTrend(){
       valueFormatter:v => state.metric === 'delta' ? signed(v) : fmt(v)},
     xAxis:{type:'category', data:dates.map(d => d.slice(5)), boundaryGap:false, ...ax, splitLine:{show:false}},
     yAxis:{type:'value', scale:state.metric === 'followers', ...ax, axisLine:{show:false}, axisLabel:{...ax.axisLabel, formatter:fmt}},
-    series:series.map(s => ({ type:'line', name:s.name, data:s.data, connectNulls:true, smooth:false, showSymbol:false,
-      symbolSize:8, lineStyle:{width:2}, itemStyle:{color:css(colorOf[s.id])}, emphasis:{focus:'series'} })),
+    series:series.map(s => ({ type:'line', name:s.name, data:s.data, smooth:false, showSymbol:false,
+      symbolSize:8, lineStyle:{width:2}, connectNulls:state.metric === 'followers', itemStyle:{color:css(colorOf[s.id])}, emphasis:{focus:'series'} })),
   }, true);
   document.getElementById('trendTable').innerHTML = '<table><tr><th>日期</th>' + series.map(s => `<th>${esc(s.name)}</th>`).join('') + '</tr>' +
     dates.slice().reverse().map((d,ri) => { const i = dates.length-1-ri;
@@ -252,7 +253,8 @@ function renderWorks(){
     const isMp = w.platform === 'mp';
     const er = w.views ? (((w.likes||0)+(w.comments||0)+(w.shares||0))/w.views*100).toFixed(1)+'%' : '—';
     const extra = Object.entries(w.extra || {}).map(([k,v]) => `<span>${esc(k)} ${typeof v === 'number' ? fmt(v) : esc(v)}</span>`).join('');
-    const title = w.url ? `<a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.title) || '（无标题）'}</a>` : (esc(w.title) || '（无标题）');
+    const url = safeUrl(w.url);
+    const title = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(w.title) || '（无标题）'}</a>` : (esc(w.title) || '（无标题）');
     return `<div class="card work">
       <div class="t">${title}</div>
       <div class="big">${fmt(w.views)}<div class="delta ${cls(w.views_gain)}">${w.views_gain != null ? '昨日 ' + signed(w.views_gain) : ''}</div></div>

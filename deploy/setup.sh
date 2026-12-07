@@ -14,6 +14,9 @@ else
   yum install -y nginx git openssl
 fi
 
+export GIT_SSH_COMMAND="ssh -o StrictHostKeyChecking=accept-new"
+ssh -o StrictHostKeyChecking=accept-new -T git@github.com >/dev/null 2>&1 || true  # 记下 GitHub 主机指纹，之后定时拉取不会卡住
+
 if [ ! -d "$DIR/.git" ]; then
   git clone --depth 1 "$REPO" "$DIR"
 else
@@ -33,7 +36,7 @@ server {
     auth_basic "creator dashboard";
     auth_basic_user_file /etc/nginx/creator-dashboard.htpasswd;
     location ~ /\.git { deny all; }
-    location ~ ^/(data/snapshots|deploy|scripts|NOVA\.md|config\.json) { deny all; }
+    location ~ ^/(data/snapshots|data/demo|deploy|scripts|\.github|NOVA\.md|README\.md|config\.json) { deny all; }
     location = /data/dashboard.json { add_header Cache-Control "no-cache"; }
     location /reports/ { default_type "text/plain; charset=utf-8"; }
 }
