@@ -17,7 +17,7 @@ Nova 云电脑 ──读创作者中心──▶ data/snapshots/日期.json ─�
 1. **给阿里云服务器读权限（仓库是私有的）**：以 root 身份运行 `ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519 -N ""`，然后把 `cat ~/.ssh/id_ed25519.pub` 的输出添加到仓库的 Settings → Deploy keys（不用勾选写权限）。
 2. **部署**（root）：
    ```bash
-   git clone git@github.com:yuhengluo01/creator-dashboard.git /var/www/creator-dashboard
+   git clone git@github.com:yuhengluo01/creat-dashboard.git /var/www/creator-dashboard
    bash /var/www/creator-dashboard/deploy/setup.sh 用户名 密码
    ```
    最后到阿里云安全组里放行 8088 端口。
