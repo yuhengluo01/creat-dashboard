@@ -1,0 +1,471 @@
+{
+ "date": "2026-11-30",
+ "collected_at": "2026-11-30T21:10:00+08:00",
+ "accounts": [
+  {
+   "id": "douyin-1",
+   "platform": "douyin",
+   "name": "demo抖音①",
+   "status": "ok",
+   "followers": 18404,
+   "total_likes": 4910,
+   "works_count": 5,
+   "yesterday": {
+    "views": 1144,
+    "new_followers_net": -6
+   },
+   "works": [
+    {
+     "id": "douyin-1-0",
+     "title": "鬼压床其实是大脑没关机 #科普",
+     "published_at": "2026-11-07",
+     "views": 49363,
+     "likes": 2461,
+     "comments": 192,
+     "shares": 292,
+     "favorites": 487
+    },
+    {
+     "id": "douyin-1-6",
+     "title": "西游记第一回 石猴出世 #科普",
+     "published_at": "2026-11-13",
+     "views": 16171,
+     "likes": 803,
+     "comments": 60,
+     "shares": 93,
+     "favorites": 157
+    },
+    {
+     "id": "douyin-1-9",
+     "title": "什么人不能深交 #科普",
+     "published_at": "2026-11-16",
+     "views": 17528,
+     "likes": 871,
+     "comments": 65,
+     "shares": 101,
+     "favorites": 170
+    },
+    {
+     "id": "douyin-1-15",
+     "title": "INTJ 谈恋爱是什么样 #科普",
+     "published_at": "2026-11-22",
+     "views": 8485,
+     "likes": 418,
+     "comments": 30,
+     "shares": 47,
+     "favorites": 80
+    },
+    {
+     "id": "douyin-1-21",
+     "title": "电磁感应 3 分钟讲透 #科普",
+     "published_at": "2026-11-28",
+     "views": 7180,
+     "likes": 357,
+     "comments": 27,
+     "shares": 41,
+     "favorites": 70
+    }
+   ]
+  },
+  {
+   "id": "douyin-2",
+   "platform": "douyin",
+   "name": "demo抖音②",
+   "status": "ok",
+   "followers": 5255,
+   "total_likes": 1873,
+   "works_count": 8,
+   "yesterday": {
+    "views": 657,
+    "new_followers_net": 3
+   },
+   "works": [
+    {
+     "id": "douyin-2-0",
+     "title": "鬼压床其实是大脑没关机 #科普",
+     "published_at": "2026-11-07",
+     "views": 4460,
+     "likes": 218,
+     "comments": 14,
+     "shares": 22,
+     "favorites": 41
+    },
+    {
+     "id": "douyin-2-3",
+     "title": "化合价一页懂 #科普",
+     "published_at": "2026-11-10",
+     "views": 8191,
+     "likes": 402,
+     "comments": 28,
+     "shares": 43,
+     "favorites": 76
+    },
+    {
+     "id": "douyin-2-6",
+     "title": "西游记第一回 石猴出世 #科普",
+     "published_at": "2026-11-13",
+     "views": 4132,
+     "likes": 201,
+     "comments": 13,
+     "shares": 21,
+     "favorites": 37
+    },
+    {
+     "id": "douyin-2-9",
+     "title": "什么人不能深交 #科普",
+     "published_at": "2026-11-16",
+     "views": 4178,
+     "likes": 204,
+     "comments": 13,
+     "shares": 22,
+     "favorites": 39
+    },
+    {
+     "id": "douyin-2-12",
+     "title": "出头鸟为什么总挨打 #科普",
+     "published_at": "2026-11-19",
+     "views": 4093,
+     "likes": 198,
+     "comments": 13,
+     "shares": 21,
+     "favorites": 37
+    },
+    {
+     "id": "douyin-2-15",
+     "title": "INTJ 谈恋爱是什么样 #科普",
+     "published_at": "2026-11-22",
+     "views": 4789,
+     "likes": 236,
+     "comments": 15,
+     "shares": 25,
+     "favorites": 44
+    },
+    {
+     "id": "douyin-2-18",
+     "title": "海市蜃楼的真相 #科普",
+     "published_at": "2026-11-25",
+     "views": 4482,
+     "likes": 221,
+     "comments": 14,
+     "shares": 23,
+     "favorites": 42
+    },
+    {
+     "id": "douyin-2-21",
+     "title": "电磁感应 3 分钟讲透 #科普",
+     "published_at": "2026-11-28",
+     "views": 3885,
+     "likes": 193,
+     "comments": 15,
+     "shares": 22,
+     "favorites": 37
+    }
+   ]
+  },
+  {
+   "id": "kuaishou-1",
+   "platform": "kuaishou",
+   "name": "demo快手①",
+   "status": "ok",
+   "followers": 7544,
+   "total_likes": 2372,
+   "works_count": 4,
+   "yesterday": {
+    "views": 170,
+    "new_followers_net": -7
+   },
+   "works": [
+    {
+     "id": "kuaishou-1-0",
+     "title": "鬼压床其实是大脑没关机",
+     "published_at": "2026-11-07",
+     "views": 26759,
+     "likes": 1329,
+     "comments": 102,
+     "shares": 155,
+     "favorites": 262
+    },
+    {
+     "id": "kuaishou-1-6",
+     "title": "西游记第一回 石猴出世",
+     "published_at": "2026-11-13",
+     "views": 5883,
+     "likes": 288,
+     "comments": 19,
+     "shares": 30,
+     "favorites": 54
+    },
+    {
+     "id": "kuaishou-1-15",
+     "title": "INTJ 谈恋爱是什么样",
+     "published_at": "2026-11-22",
+     "views": 10829,
+     "likes": 536,
+     "comments": 39,
+     "shares": 61,
+     "favorites": 104
+    },
+    {
+     "id": "kuaishou-1-18",
+     "title": "海市蜃楼的真相",
+     "published_at": "2026-11-25",
+     "views": 4458,
+     "likes": 219,
+     "comments": 16,
+     "shares": 23,
+     "favorites": 42
+    }
+   ]
+  },
+  {
+   "id": "kuaishou-2",
+   "platform": "kuaishou",
+   "name": "demo快手②",
+   "status": "ok",
+   "followers": 2138,
+   "total_likes": 1760,
+   "works_count": 7,
+   "yesterday": {
+    "views": 133,
+    "new_followers_net": -4
+   },
+   "works": [
+    {
+     "id": "kuaishou-2-0",
+     "title": "鬼压床其实是大脑没关机",
+     "published_at": "2026-11-07",
+     "views": 2369,
+     "likes": 116,
+     "comments": 6,
+     "shares": 10,
+     "favorites": 19
+    },
+    {
+     "id": "kuaishou-2-3",
+     "title": "化合价一页懂",
+     "published_at": "2026-11-10",
+     "views": 2573,
+     "likes": 124,
+     "comments": 7,
+     "shares": 13,
+     "favorites": 22
+    },
+    {
+     "id": "kuaishou-2-6",
+     "title": "西游记第一回 石猴出世",
+     "published_at": "2026-11-13",
+     "views": 2652,
+     "likes": 128,
+     "comments": 7,
+     "shares": 13,
+     "favorites": 23
+    },
+    {
+     "id": "kuaishou-2-9",
+     "title": "什么人不能深交",
+     "published_at": "2026-11-16",
+     "views": 5797,
+     "likes": 285,
+     "comments": 19,
+     "shares": 32,
+     "favorites": 54
+    },
+    {
+     "id": "kuaishou-2-12",
+     "title": "出头鸟为什么总挨打",
+     "published_at": "2026-11-19",
+     "views": 14296,
+     "likes": 708,
+     "comments": 53,
+     "shares": 81,
+     "favorites": 137
+    },
+    {
+     "id": "kuaishou-2-15",
+     "title": "INTJ 谈恋爱是什么样",
+     "published_at": "2026-11-22",
+     "views": 2585,
+     "likes": 125,
+     "comments": 7,
+     "shares": 12,
+     "favorites": 22
+    },
+    {
+     "id": "kuaishou-2-18",
+     "title": "海市蜃楼的真相",
+     "published_at": "2026-11-25",
+     "views": 5545,
+     "likes": 274,
+     "comments": 19,
+     "shares": 31,
+     "favorites": 53
+    }
+   ]
+  },
+  {
+   "id": "bilibili",
+   "platform": "bilibili",
+   "name": "demoB站",
+   "status": "ok",
+   "followers": 3570,
+   "total_likes": 3510,
+   "works_count": 6,
+   "yesterday": {
+    "views": 3783,
+    "new_followers_net": 15
+   },
+   "works": [
+    {
+     "id": "bilibili-0",
+     "title": "鬼压床其实是大脑没关机",
+     "published_at": "2026-11-07",
+     "views": 3067,
+     "likes": 148,
+     "comments": 9,
+     "shares": 15,
+     "favorites": 26
+    },
+    {
+     "id": "bilibili-3",
+     "title": "化合价一页懂",
+     "published_at": "2026-11-10",
+     "views": 22769,
+     "likes": 1133,
+     "comments": 86,
+     "shares": 132,
+     "favorites": 222
+    },
+    {
+     "id": "bilibili-6",
+     "title": "西游记第一回 石猴出世",
+     "published_at": "2026-11-13",
+     "views": 3441,
+     "likes": 167,
+     "comments": 10,
+     "shares": 18,
+     "favorites": 29
+    },
+    {
+     "id": "bilibili-12",
+     "title": "出头鸟为什么总挨打",
+     "published_at": "2026-11-19",
+     "views": 17704,
+     "likes": 881,
+     "comments": 66,
+     "shares": 100,
+     "favorites": 172
+    },
+    {
+     "id": "bilibili-18",
+     "title": "海市蜃楼的真相",
+     "published_at": "2026-11-25",
+     "views": 7863,
+     "likes": 391,
+     "comments": 28,
+     "shares": 45,
+     "favorites": 77
+    },
+    {
+     "id": "bilibili-21",
+     "title": "电磁感应 3 分钟讲透",
+     "published_at": "2026-11-28",
+     "views": 15831,
+     "likes": 790,
+     "comments": 62,
+     "shares": 93,
+     "favorites": 157
+    }
+   ]
+  },
+  {
+   "id": "channels",
+   "platform": "channels",
+   "name": "demo视频号",
+   "status": "ok",
+   "followers": 1438,
+   "total_likes": 829,
+   "works_count": 3,
+   "yesterday": {
+    "views": 37,
+    "new_followers_net": -8
+   },
+   "works": [
+    {
+     "id": "channels-6",
+     "title": "西游记第一回 石猴出世",
+     "published_at": "2026-11-13",
+     "views": 12185,
+     "likes": 603,
+     "comments": 45,
+     "shares": 69,
+     "favorites": 117
+    },
+    {
+     "id": "channels-9",
+     "title": "什么人不能深交",
+     "published_at": "2026-11-16",
+     "views": 2292,
+     "likes": 110,
+     "comments": 6,
+     "shares": 11,
+     "favorites": 19
+    },
+    {
+     "id": "channels-18",
+     "title": "海市蜃楼的真相",
+     "published_at": "2026-11-25",
+     "views": 2384,
+     "likes": 116,
+     "comments": 7,
+     "shares": 11,
+     "favorites": 21
+    }
+   ]
+  },
+  {
+   "id": "mp",
+   "platform": "mp",
+   "name": "demo公众号",
+   "status": "ok",
+   "followers": 763,
+   "total_likes": 253,
+   "works_count": 3,
+   "yesterday": {
+    "views": 37,
+    "new_followers_net": -1
+   },
+   "works": [
+    {
+     "id": "mp-9",
+     "title": "什么人不能深交",
+     "published_at": "2026-11-16",
+     "views": 1291,
+     "likes": 60,
+     "comments": 3,
+     "shares": 4,
+     "favorites": 10
+    },
+    {
+     "id": "mp-15",
+     "title": "INTJ 谈恋爱是什么样",
+     "published_at": "2026-11-22",
+     "views": 2681,
+     "likes": 129,
+     "comments": 7,
+     "shares": 13,
+     "favorites": 24
+    },
+    {
+     "id": "mp-18",
+     "title": "海市蜃楼的真相",
+     "published_at": "2026-11-25",
+     "views": 1332,
+     "likes": 64,
+     "comments": 3,
+     "shares": 6,
+     "favorites": 10
+    }
+   ]
+  }
+ ]
+}

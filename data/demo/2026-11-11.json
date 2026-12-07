@@ -1,0 +1,189 @@
+{
+ "date": "2026-11-11",
+ "collected_at": "2026-11-11T21:10:00+08:00",
+ "accounts": [
+  {
+   "id": "douyin-1",
+   "platform": "douyin",
+   "name": "demo抖音①",
+   "status": "ok",
+   "followers": 18258,
+   "total_likes": 2343,
+   "works_count": 1,
+   "yesterday": {
+    "views": 1692,
+    "new_followers_net": 4
+   },
+   "works": [
+    {
+     "id": "douyin-1-0",
+     "title": "鬼压床其实是大脑没关机 #科普",
+     "published_at": "2026-11-07",
+     "views": 46918,
+     "likes": 2343,
+     "comments": 185,
+     "shares": 280,
+     "favorites": 466
+    }
+   ]
+  },
+  {
+   "id": "douyin-2",
+   "platform": "douyin",
+   "name": "demo抖音②",
+   "status": "ok",
+   "followers": 5237,
+   "total_likes": 478,
+   "works_count": 2,
+   "yesterday": {
+    "views": 2137,
+    "new_followers_net": 5
+   },
+   "works": [
+    {
+     "id": "douyin-2-0",
+     "title": "鬼压床其实是大脑没关机 #科普",
+     "published_at": "2026-11-07",
+     "views": 4240,
+     "likes": 210,
+     "comments": 14,
+     "shares": 22,
+     "favorites": 41
+    },
+    {
+     "id": "douyin-2-3",
+     "title": "化合价一页懂 #科普",
+     "published_at": "2026-11-10",
+     "views": 5387,
+     "likes": 268,
+     "comments": 20,
+     "shares": 31,
+     "favorites": 52
+    }
+   ]
+  },
+  {
+   "id": "kuaishou-1",
+   "platform": "kuaishou",
+   "name": "demo快手①",
+   "status": "ok",
+   "followers": 7515,
+   "total_likes": 1256,
+   "works_count": 1,
+   "yesterday": {
+    "views": 1255,
+    "new_followers_net": -3
+   },
+   "works": [
+    {
+     "id": "kuaishou-1-0",
+     "title": "鬼压床其实是大脑没关机",
+     "published_at": "2026-11-07",
+     "views": 25192,
+     "likes": 1256,
+     "comments": 99,
+     "shares": 148,
+     "favorites": 249
+    }
+   ]
+  },
+  {
+   "id": "kuaishou-2",
+   "platform": "kuaishou",
+   "name": "demo快手②",
+   "status": "ok",
+   "followers": 2086,
+   "total_likes": 197,
+   "works_count": 2,
+   "yesterday": {
+    "views": 763,
+    "new_followers_net": -8
+   },
+   "works": [
+    {
+     "id": "kuaishou-2-0",
+     "title": "鬼压床其实是大脑没关机",
+     "published_at": "2026-11-07",
+     "views": 2248,
+     "likes": 111,
+     "comments": 6,
+     "shares": 10,
+     "favorites": 19
+    },
+    {
+     "id": "kuaishou-2-3",
+     "title": "化合价一页懂",
+     "published_at": "2026-11-10",
+     "views": 1738,
+     "likes": 86,
+     "comments": 6,
+     "shares": 10,
+     "favorites": 16
+    }
+   ]
+  },
+  {
+   "id": "bilibili",
+   "platform": "bilibili",
+   "name": "demoB站",
+   "status": "ok",
+   "followers": 3378,
+   "total_likes": 921,
+   "works_count": 2,
+   "yesterday": {
+    "views": 4868,
+    "new_followers_net": 18
+   },
+   "works": [
+    {
+     "id": "bilibili-0",
+     "title": "鬼压床其实是大脑没关机",
+     "published_at": "2026-11-07",
+     "views": 2878,
+     "likes": 141,
+     "comments": 9,
+     "shares": 15,
+     "favorites": 26
+    },
+    {
+     "id": "bilibili-3",
+     "title": "化合价一页懂",
+     "published_at": "2026-11-10",
+     "views": 15610,
+     "likes": 780,
+     "comments": 61,
+     "shares": 93,
+     "favorites": 155
+    }
+   ]
+  },
+  {
+   "id": "channels",
+   "platform": "channels",
+   "name": "demo视频号",
+   "status": "ok",
+   "followers": 1467,
+   "total_likes": 0,
+   "works_count": 0,
+   "yesterday": {
+    "views": 0,
+    "new_followers_net": -5
+   },
+   "works": []
+  },
+  {
+   "id": "mp",
+   "platform": "mp",
+   "name": "demo公众号",
+   "status": "ok",
+   "followers": 870,
+   "total_likes": 0,
+   "works_count": 0,
+   "yesterday": {
+    "views": 0,
+    "new_followers_net": -9
+   },
+   "works": []
+  }
+ ]
+}

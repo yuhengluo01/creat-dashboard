@@ -1,0 +1,250 @@
+{
+ "date": "2026-11-15",
+ "collected_at": "2026-11-15T21:10:00+08:00",
+ "accounts": [
+  {
+   "id": "douyin-1",
+   "platform": "douyin",
+   "name": "demo抖音①",
+   "status": "ok",
+   "followers": 18310,
+   "total_likes": 3101,
+   "works_count": 2,
+   "yesterday": {
+    "views": 2032,
+    "new_followers_net": 2
+   },
+   "works": [
+    {
+     "id": "douyin-1-0",
+     "title": "鬼压床其实是大脑没关机 #科普",
+     "published_at": "2026-11-07",
+     "views": 49133,
+     "likes": 2452,
+     "comments": 192,
+     "shares": 292,
+     "favorites": 487
+    },
+    {
+     "id": "douyin-1-6",
+     "title": "西游记第一回 石猴出世 #科普",
+     "published_at": "2026-11-13",
+     "views": 12992,
+     "likes": 649,
+     "comments": 51,
+     "shares": 77,
+     "favorites": 128
+    }
+   ]
+  },
+  {
+   "id": "douyin-2",
+   "platform": "douyin",
+   "name": "demo抖音②",
+   "status": "ok",
+   "followers": 5246,
+   "total_likes": 775,
+   "works_count": 3,
+   "yesterday": {
+    "views": 958,
+    "new_followers_net": -2
+   },
+   "works": [
+    {
+     "id": "douyin-2-0",
+     "title": "鬼压床其实是大脑没关机 #科普",
+     "published_at": "2026-11-07",
+     "views": 4446,
+     "likes": 218,
+     "comments": 14,
+     "shares": 22,
+     "favorites": 41
+    },
+    {
+     "id": "douyin-2-3",
+     "title": "化合价一页懂 #科普",
+     "published_at": "2026-11-10",
+     "views": 7988,
+     "likes": 396,
+     "comments": 28,
+     "shares": 43,
+     "favorites": 76
+    },
+    {
+     "id": "douyin-2-6",
+     "title": "西游记第一回 石猴出世 #科普",
+     "published_at": "2026-11-13",
+     "views": 3245,
+     "likes": 161,
+     "comments": 12,
+     "shares": 18,
+     "favorites": 30
+    }
+   ]
+  },
+  {
+   "id": "kuaishou-1",
+   "platform": "kuaishou",
+   "name": "demo快手①",
+   "status": "ok",
+   "followers": 7534,
+   "total_likes": 1572,
+   "works_count": 2,
+   "yesterday": {
+    "views": 752,
+    "new_followers_net": 4
+   },
+   "works": [
+    {
+     "id": "kuaishou-1-0",
+     "title": "鬼压床其实是大脑没关机",
+     "published_at": "2026-11-07",
+     "views": 26613,
+     "likes": 1325,
+     "comments": 102,
+     "shares": 155,
+     "favorites": 262
+    },
+    {
+     "id": "kuaishou-1-6",
+     "title": "西游记第一回 石猴出世",
+     "published_at": "2026-11-13",
+     "views": 4980,
+     "likes": 247,
+     "comments": 18,
+     "shares": 28,
+     "favorites": 48
+    }
+   ]
+  },
+  {
+   "id": "kuaishou-2",
+   "platform": "kuaishou",
+   "name": "demo快手②",
+   "status": "ok",
+   "followers": 2079,
+   "total_likes": 347,
+   "works_count": 3,
+   "yesterday": {
+    "views": 439,
+    "new_followers_net": -3
+   },
+   "works": [
+    {
+     "id": "kuaishou-2-0",
+     "title": "鬼压床其实是大脑没关机",
+     "published_at": "2026-11-07",
+     "views": 2359,
+     "likes": 116,
+     "comments": 6,
+     "shares": 10,
+     "favorites": 19
+    },
+    {
+     "id": "kuaishou-2-3",
+     "title": "化合价一页懂",
+     "published_at": "2026-11-10",
+     "views": 2496,
+     "likes": 122,
+     "comments": 7,
+     "shares": 13,
+     "favorites": 22
+    },
+    {
+     "id": "kuaishou-2-6",
+     "title": "西游记第一回 石猴出世",
+     "published_at": "2026-11-13",
+     "views": 2215,
+     "likes": 109,
+     "comments": 7,
+     "shares": 12,
+     "favorites": 21
+    }
+   ]
+  },
+  {
+   "id": "bilibili",
+   "platform": "bilibili",
+   "name": "demoB站",
+   "status": "ok",
+   "followers": 3409,
+   "total_likes": 1388,
+   "works_count": 3,
+   "yesterday": {
+    "views": 771,
+    "new_followers_net": -2
+   },
+   "works": [
+    {
+     "id": "bilibili-0",
+     "title": "鬼压床其实是大脑没关机",
+     "published_at": "2026-11-07",
+     "views": 3055,
+     "likes": 148,
+     "comments": 9,
+     "shares": 15,
+     "favorites": 26
+    },
+    {
+     "id": "bilibili-3",
+     "title": "化合价一页懂",
+     "published_at": "2026-11-10",
+     "views": 22068,
+     "likes": 1101,
+     "comments": 85,
+     "shares": 130,
+     "favorites": 217
+    },
+    {
+     "id": "bilibili-6",
+     "title": "西游记第一回 石猴出世",
+     "published_at": "2026-11-13",
+     "views": 2815,
+     "likes": 139,
+     "comments": 10,
+     "shares": 16,
+     "favorites": 26
+    }
+   ]
+  },
+  {
+   "id": "channels",
+   "platform": "channels",
+   "name": "demo视频号",
+   "status": "ok",
+   "followers": 1510,
+   "total_likes": 506,
+   "works_count": 1,
+   "yesterday": {
+    "views": 1432,
+    "new_followers_net": 4
+   },
+   "works": [
+    {
+     "id": "channels-6",
+     "title": "西游记第一回 石猴出世",
+     "published_at": "2026-11-13",
+     "views": 10155,
+     "likes": 506,
+     "comments": 39,
+     "shares": 60,
+     "favorites": 100
+    }
+   ]
+  },
+  {
+   "id": "mp",
+   "platform": "mp",
+   "name": "demo公众号",
+   "status": "ok",
+   "followers": 838,
+   "total_likes": 0,
+   "works_count": 0,
+   "yesterday": {
+    "views": 0,
+    "new_followers_net": -5
+   },
+   "works": []
+  }
+ ]
+}

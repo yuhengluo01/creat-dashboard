@@ -1,0 +1,19 @@
+{
+  "_说明": "7 个账号的固定编号。name 填你的账号昵称（Nova 第一次采集时也会自动填进快照）。id 不要改，历史数据靠它对上。",
+  "timezone": "Asia/Shanghai",
+  "accounts": [
+    { "id": "douyin-1",   "platform": "douyin",   "name": "抖音①",     "creator_url": "https://creator.douyin.com/" },
+    { "id": "douyin-2",   "platform": "douyin",   "name": "抖音②",     "creator_url": "https://creator.douyin.com/" },
+    { "id": "kuaishou-1", "platform": "kuaishou", "name": "快手①",     "creator_url": "https://cp.kuaishou.com/" },
+    { "id": "kuaishou-2", "platform": "kuaishou", "name": "快手②",     "creator_url": "https://cp.kuaishou.com/" },
+    { "id": "bilibili",   "platform": "bilibili", "name": "B站",       "creator_url": "https://member.bilibili.com/platform/home" },
+    { "id": "channels",   "platform": "channels", "name": "视频号",    "creator_url": "https://channels.weixin.qq.com/platform" },
+    { "id": "mp",         "platform": "mp",       "name": "公众号",    "creator_url": "https://mp.weixin.qq.com/" }
+  ],
+  "alerts": {
+    "_说明": "日报里的爆款/下滑判断阈值",
+    "viral_views_gain": 10000,
+    "viral_ratio_vs_avg": 3.0,
+    "follower_drop_warn": 20
+  }
+}

@@ -1,0 +1,301 @@
+{
+ "date": "2026-11-18",
+ "collected_at": "2026-11-18T21:10:00+08:00",
+ "accounts": [
+  {
+   "id": "douyin-1",
+   "platform": "douyin",
+   "name": "demo抖音①",
+   "status": "ok",
+   "followers": 18391,
+   "total_likes": 3979,
+   "works_count": 3,
+   "yesterday": {
+    "views": 3132,
+    "new_followers_net": 18
+   },
+   "works": [
+    {
+     "id": "douyin-1-0",
+     "title": "鬼压床其实是大脑没关机 #科普",
+     "published_at": "2026-11-07",
+     "views": 49322,
+     "likes": 2460,
+     "comments": 192,
+     "shares": 292,
+     "favorites": 487
+    },
+    {
+     "id": "douyin-1-6",
+     "title": "西游记第一回 石猴出世 #科普",
+     "published_at": "2026-11-13",
+     "views": 15661,
+     "likes": 781,
+     "comments": 60,
+     "shares": 92,
+     "favorites": 154
+    },
+    {
+     "id": "douyin-1-9",
+     "title": "什么人不能深交 #科普",
+     "published_at": "2026-11-16",
+     "views": 14780,
+     "likes": 738,
+     "comments": 58,
+     "shares": 87,
+     "favorites": 146
+    }
+   ]
+  },
+  {
+   "id": "douyin-2",
+   "platform": "douyin",
+   "name": "demo抖音②",
+   "status": "ok",
+   "followers": 5252,
+   "total_likes": 985,
+   "works_count": 4,
+   "yesterday": {
+    "views": 610,
+    "new_followers_net": -7
+   },
+   "works": [
+    {
+     "id": "douyin-2-0",
+     "title": "鬼压床其实是大脑没关机 #科普",
+     "published_at": "2026-11-07",
+     "views": 4459,
+     "likes": 218,
+     "comments": 14,
+     "shares": 22,
+     "favorites": 41
+    },
+    {
+     "id": "douyin-2-3",
+     "title": "化合价一页懂 #科普",
+     "published_at": "2026-11-10",
+     "views": 8160,
+     "likes": 402,
+     "comments": 28,
+     "shares": 43,
+     "favorites": 76
+    },
+    {
+     "id": "douyin-2-6",
+     "title": "西游记第一回 石猴出世 #科普",
+     "published_at": "2026-11-13",
+     "views": 4001,
+     "likes": 197,
+     "comments": 13,
+     "shares": 21,
+     "favorites": 37
+    },
+    {
+     "id": "douyin-2-9",
+     "title": "什么人不能深交 #科普",
+     "published_at": "2026-11-16",
+     "views": 3388,
+     "likes": 168,
+     "comments": 12,
+     "shares": 19,
+     "favorites": 33
+    }
+   ]
+  },
+  {
+   "id": "kuaishou-1",
+   "platform": "kuaishou",
+   "name": "demo快手①",
+   "status": "ok",
+   "followers": 7515,
+   "total_likes": 1612,
+   "works_count": 2,
+   "yesterday": {
+    "views": 127,
+    "new_followers_net": -11
+   },
+   "works": [
+    {
+     "id": "kuaishou-1-0",
+     "title": "鬼压床其实是大脑没关机",
+     "published_at": "2026-11-07",
+     "views": 26734,
+     "likes": 1329,
+     "comments": 102,
+     "shares": 155,
+     "favorites": 262
+    },
+    {
+     "id": "kuaishou-1-6",
+     "title": "西游记第一回 石猴出世",
+     "published_at": "2026-11-13",
+     "views": 5747,
+     "likes": 283,
+     "comments": 19,
+     "shares": 30,
+     "favorites": 54
+    }
+   ]
+  },
+  {
+   "id": "kuaishou-2",
+   "platform": "kuaishou",
+   "name": "demo快手②",
+   "status": "ok",
+   "followers": 2096,
+   "total_likes": 613,
+   "works_count": 4,
+   "yesterday": {
+    "views": 909,
+    "new_followers_net": 0
+   },
+   "works": [
+    {
+     "id": "kuaishou-2-0",
+     "title": "鬼压床其实是大脑没关机",
+     "published_at": "2026-11-07",
+     "views": 2368,
+     "likes": 116,
+     "comments": 6,
+     "shares": 10,
+     "favorites": 19
+    },
+    {
+     "id": "kuaishou-2-3",
+     "title": "化合价一页懂",
+     "published_at": "2026-11-10",
+     "views": 2564,
+     "likes": 124,
+     "comments": 7,
+     "shares": 13,
+     "favorites": 22
+    },
+    {
+     "id": "kuaishou-2-6",
+     "title": "西游记第一回 石猴出世",
+     "published_at": "2026-11-13",
+     "views": 2595,
+     "likes": 127,
+     "comments": 7,
+     "shares": 13,
+     "favorites": 23
+    },
+    {
+     "id": "kuaishou-2-9",
+     "title": "什么人不能深交",
+     "published_at": "2026-11-16",
+     "views": 4936,
+     "likes": 246,
+     "comments": 18,
+     "shares": 29,
+     "favorites": 48
+    }
+   ]
+  },
+  {
+   "id": "bilibili",
+   "platform": "bilibili",
+   "name": "demoB站",
+   "status": "ok",
+   "followers": 3400,
+   "total_likes": 1443,
+   "works_count": 3,
+   "yesterday": {
+    "views": 193,
+    "new_followers_net": -6
+   },
+   "works": [
+    {
+     "id": "bilibili-0",
+     "title": "鬼压床其实是大脑没关机",
+     "published_at": "2026-11-07",
+     "views": 3066,
+     "likes": 148,
+     "comments": 9,
+     "shares": 15,
+     "favorites": 26
+    },
+    {
+     "id": "bilibili-3",
+     "title": "化合价一页懂",
+     "published_at": "2026-11-10",
+     "views": 22683,
+     "likes": 1131,
+     "comments": 86,
+     "shares": 132,
+     "favorites": 222
+    },
+    {
+     "id": "bilibili-6",
+     "title": "西游记第一回 石猴出世",
+     "published_at": "2026-11-13",
+     "views": 3338,
+     "likes": 164,
+     "comments": 10,
+     "shares": 18,
+     "favorites": 29
+    }
+   ]
+  },
+  {
+   "id": "channels",
+   "platform": "channels",
+   "name": "demo视频号",
+   "status": "ok",
+   "followers": 1508,
+   "total_likes": 687,
+   "works_count": 2,
+   "yesterday": {
+    "views": 667,
+    "new_followers_net": -7
+   },
+   "works": [
+    {
+     "id": "channels-6",
+     "title": "西游记第一回 石猴出世",
+     "published_at": "2026-11-13",
+     "views": 11866,
+     "likes": 590,
+     "comments": 45,
+     "shares": 69,
+     "favorites": 116
+    },
+    {
+     "id": "channels-9",
+     "title": "什么人不能深交",
+     "published_at": "2026-11-16",
+     "views": 1968,
+     "likes": 97,
+     "comments": 6,
+     "shares": 11,
+     "favorites": 18
+    }
+   ]
+  },
+  {
+   "id": "mp",
+   "platform": "mp",
+   "name": "demo公众号",
+   "status": "ok",
+   "followers": 828,
+   "total_likes": 52,
+   "works_count": 1,
+   "yesterday": {
+    "views": 144,
+    "new_followers_net": -2
+   },
+   "works": [
+    {
+     "id": "mp-9",
+     "title": "什么人不能深交",
+     "published_at": "2026-11-16",
+     "views": 1062,
+     "likes": 52,
+     "comments": 3,
+     "shares": 4,
+     "favorites": 9
+    }
+   ]
+  }
+ ]
+}

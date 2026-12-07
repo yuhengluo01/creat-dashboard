@@ -1,0 +1,159 @@
+{
+ "date": "2026-11-07",
+ "collected_at": "2026-11-07T21:10:00+08:00",
+ "accounts": [
+  {
+   "id": "douyin-1",
+   "platform": "douyin",
+   "name": "demo抖音①",
+   "status": "ok",
+   "followers": 18118,
+   "total_likes": 994,
+   "works_count": 1,
+   "yesterday": {
+    "views": 19891,
+    "new_followers_net": 118
+   },
+   "works": [
+    {
+     "id": "douyin-1-0",
+     "title": "鬼压床其实是大脑没关机 #科普",
+     "published_at": "2026-11-07",
+     "views": 19891,
+     "likes": 994,
+     "comments": 79,
+     "shares": 119,
+     "favorites": 198
+    }
+   ]
+  },
+  {
+   "id": "douyin-2",
+   "platform": "douyin",
+   "name": "demo抖音②",
+   "status": "ok",
+   "followers": 5210,
+   "total_likes": 96,
+   "works_count": 1,
+   "yesterday": {
+    "views": 1920,
+    "new_followers_net": 10
+   },
+   "works": [
+    {
+     "id": "douyin-2-0",
+     "title": "鬼压床其实是大脑没关机 #科普",
+     "published_at": "2026-11-07",
+     "views": 1920,
+     "likes": 96,
+     "comments": 7,
+     "shares": 11,
+     "favorites": 19
+    }
+   ]
+  },
+  {
+   "id": "kuaishou-1",
+   "platform": "kuaishou",
+   "name": "demo快手①",
+   "status": "ok",
+   "followers": 7464,
+   "total_likes": 607,
+   "works_count": 1,
+   "yesterday": {
+    "views": 12159,
+    "new_followers_net": 64
+   },
+   "works": [
+    {
+     "id": "kuaishou-1-0",
+     "title": "鬼压床其实是大脑没关机",
+     "published_at": "2026-11-07",
+     "views": 12159,
+     "likes": 607,
+     "comments": 48,
+     "shares": 72,
+     "favorites": 121
+    }
+   ]
+  },
+  {
+   "id": "kuaishou-2",
+   "platform": "kuaishou",
+   "name": "demo快手②",
+   "status": "ok",
+   "followers": 2097,
+   "total_likes": 57,
+   "works_count": 1,
+   "yesterday": {
+    "views": 1145,
+    "new_followers_net": -3
+   },
+   "works": [
+    {
+     "id": "kuaishou-2-0",
+     "title": "鬼压床其实是大脑没关机",
+     "published_at": "2026-11-07",
+     "views": 1145,
+     "likes": 57,
+     "comments": 4,
+     "shares": 6,
+     "favorites": 11
+    }
+   ]
+  },
+  {
+   "id": "bilibili",
+   "platform": "bilibili",
+   "name": "demoB站",
+   "status": "ok",
+   "followers": 3304,
+   "total_likes": 61,
+   "works_count": 1,
+   "yesterday": {
+    "views": 1238,
+    "new_followers_net": 4
+   },
+   "works": [
+    {
+     "id": "bilibili-0",
+     "title": "鬼压床其实是大脑没关机",
+     "published_at": "2026-11-07",
+     "views": 1238,
+     "likes": 61,
+     "comments": 4,
+     "shares": 7,
+     "favorites": 12
+    }
+   ]
+  },
+  {
+   "id": "channels",
+   "platform": "channels",
+   "name": "demo视频号",
+   "status": "ok",
+   "followers": 1490,
+   "total_likes": 0,
+   "works_count": 0,
+   "yesterday": {
+    "views": 0,
+    "new_followers_net": -10
+   },
+   "works": []
+  },
+  {
+   "id": "mp",
+   "platform": "mp",
+   "name": "demo公众号",
+   "status": "ok",
+   "followers": 890,
+   "total_likes": 0,
+   "works_count": 0,
+   "yesterday": {
+    "views": 0,
+    "new_followers_net": -10
+   },
+   "works": []
+  }
+ ]
+}

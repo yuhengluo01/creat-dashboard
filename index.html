@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>创作者数据看板</title>
+<style>
+:root{
+  color-scheme:light;
+  --bg:#f6f6f4;--surface-1:#ffffff;--surface-2:#f0f0ee;--border:#e4e4e0;
+  --text-primary:#191919;--text-secondary:#666666;--text-tertiary:#8a8a8a;
+  --grid:#ececea;
+  --s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--s6:#008a17;--s7:#6a4ce2;
+  --good:#0a7d2c;--bad:#c62828;--warn-bg:#fff4e0;--warn-text:#8a5300;
+}
+@media (prefers-color-scheme:dark){:root{
+  color-scheme:dark;
+  --bg:#111111;--surface-1:#191919;--surface-2:#222222;--border:#2e2e2e;
+  --text-primary:#efefef;--text-secondary:#9c9c9c;--text-tertiary:#777777;
+  --grid:#2a2a2a;
+  --s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#0aac23;--s7:#9887ef;
+  --good:#3ccf68;--bad:#ff6b6b;--warn-bg:#3a2a0c;--warn-text:#ffc861;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text-primary);
+  font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:12px}
+h1{font-size:20px;margin:0}
+.sub{color:var(--text-secondary);font-size:12px}
+.banner{background:var(--warn-bg);color:var(--warn-text);border-radius:10px;padding:8px 12px;margin-bottom:12px;font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:12px}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:14px;padding:14px}
+.kpi .label{color:var(--text-secondary);font-size:12px}
+.kpi .val{font-size:24px;font-weight:650;font-variant-numeric:tabular-nums;margin-top:2px}
+.delta{font-size:12px;font-variant-numeric:tabular-nums}
+.up{color:var(--good)}.down{color:var(--bad)}.flat{color:var(--text-tertiary)}
+h2{font-size:15px;margin:22px 0 10px}
+.accounts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.acc{cursor:pointer;transition:border-color .15s;position:relative}
+.acc.active{border-color:var(--text-primary)}
+.acc .top{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--text-secondary)}
+.dot{width:9px;height:9px;border-radius:50%;flex:none}
+.acc .name{font-weight:600;font-size:14px;margin:4px 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.acc .f{font-size:20px;font-weight:650;font-variant-numeric:tabular-nums}
+.acc .meta{font-size:12px;color:var(--text-secondary)}
+.acc .warn{margin-top:6px;font-size:12px;background:var(--warn-bg);color:var(--warn-text);border-radius:6px;padding:2px 6px;display:inline-block}
+.toolbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px}
+.seg{display:inline-flex;background:var(--surface-2);border-radius:9px;padding:2px}
+.seg button{border:0;background:transparent;color:var(--text-secondary);padding:5px 10px;border-radius:7px;font:inherit;font-size:13px;cursor:pointer}
+.seg button.on{background:var(--surface-1);color:var(--text-primary);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+select{font:inherit;font-size:13px;padding:5px 8px;border-radius:8px;border:1px solid var(--border);background:var(--surface-1);color:var(--text-primary)}
+.chart{width:100%;height:300px}
+.works{display:flex;flex-direction:column;gap:8px}
+.work{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:12px 14px}
+.work .t{font-weight:550;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.work .t a{color:inherit;text-decoration:none}
+.work .m{grid-column:1/3;display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--text-secondary);font-size:12px;font-variant-numeric:tabular-nums}
+.work .big{text-align:right;font-weight:650;font-variant-numeric:tabular-nums}
+.work .acct{display:flex;align-items:center;gap:5px}
+.empty{color:var(--text-tertiary);text-align:center;padding:24px}
+.more{display:block;margin:10px auto 0;border:1px solid var(--border);background:var(--surface-1);color:var(--text-primary);padding:7px 18px;border-radius:9px;font:inherit;cursor:pointer}
+.cross-list{display:flex;flex-direction:column;gap:6px;margin-bottom:10px}
+.cross-item{padding:8px 12px;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.cross-item.on{border-color:var(--text-primary)}
+.cross-item span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cross-item span:last-child{color:var(--text-secondary);font-variant-numeric:tabular-nums;flex:none}
+details{margin-top:8px}summary{cursor:pointer;color:var(--text-secondary);font-size:12px}
+table{border-collapse:collapse;width:100%;font-size:12px;font-variant-numeric:tabular-nums;margin-top:6px}
+th,td{text-align:right;padding:4px 6px;border-bottom:1px solid var(--border)}th:first-child,td:first-child{text-align:left}
+footer{color:var(--text-tertiary);font-size:12px;text-align:center;margin:28px 0 8px}
+@media (max-width:640px){.kpis{grid-template-columns:repeat(2,1fr)}.kpi .val{font-size:20px}.chart{height:260px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1>创作者数据看板</h1><div class="sub" id="dataDate">加载中…</div></div>
+    <div class="sub" id="genAt"></div>
+  </header>
+  <div id="banners"></div>
+  <div class="kpis" id="kpis"></div>
+
+  <h2>账号</h2>
+  <div class="accounts" id="accounts"></div>
+
+  <h2>趋势</h2>
+  <div class="card">
+    <div class="toolbar">
+      <div class="seg" id="metricSeg">
+        <button data-v="followers" class="on">粉丝数</button>
+        <button data-v="delta">每日净增</button>
+        <button data-v="views">每日播放</button>
+      </div>
+      <div class="seg" id="rangeSeg">
+        <button data-v="7">7天</button>
+        <button data-v="30" class="on">30天</button>
+        <button data-v="0">全部</button>
+      </div>
+    </div>
+    <div class="chart" id="trendChart"></div>
+    <details><summary>查看数据表</summary><div id="trendTable"></div></details>
+  </div>
+
+  <h2>作品</h2>
+  <div class="toolbar">
+    <select id="accFilter"><option value="">全部账号</option></select>
+    <select id="sortBy">
+      <option value="published_at">最新发布</option>
+      <option value="views">累计播放</option>
+      <option value="views_gain">昨日新增播放</option>
+      <option value="likes">点赞</option>
+      <option value="engage">互动率</option>
+    </select>
+  </div>
+  <div class="works" id="works"></div>
+  <button class="more" id="moreBtn" hidden>显示更多</button>
+
+  <h2>跨平台对比 <span class="sub">同一条内容在各账号的表现</span></h2>
+  <div class="card">
+    <div class="cross-list" id="crossList"></div>
+    <div class="chart" id="crossChart" style="height:240px"></div>
+  </div>
+
+  <footer>数据由 Nova 每天从各平台创作者中心读取 · 只读不改</footer>
+</div>
+
+<script src="vendor/echarts.min.js"></script>
+<script>
+const SLOTS = ['--s1','--s2','--s3','--s4','--s5','--s6','--s7'];
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const state = { metric:'followers', range:30, acc:'', sort:'published_at', shown:20, cross:0 };
+let D, colorOf = {}, nameOf = {}, trend, crossC;
+
+const fmt = n => n == null ? '—' : Math.abs(n) >= 1e4 ? (n/1e4).toFixed(n >= 1e6 ? 0 : 1) + '万' : n.toLocaleString('zh-CN');
+const signed = n => n == null ? '—' : (n > 0 ? '+' : '') + fmt(n);
+const cls = n => n == null || n === 0 ? 'flat' : n > 0 ? 'up' : 'down';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct = n => n == null ? null : (n <= 1 ? n*100 : n).toFixed(1) + '%';
+
+fetch('data/dashboard.json?t=' + Date.now()).then(r => r.json()).then(d => { D = d; init(); })
+  .catch(e => { document.getElementById('dataDate').textContent = '还没有数据：等 Nova 第一次采集后刷新'; });
+
+function init(){
+  D.accounts.forEach((a,i) => { colorOf[a.id] = SLOTS[i % SLOTS.length]; nameOf[a.id] = a.name; });
+  document.getElementById('dataDate').textContent = '数据日期 ' + D.latest_date;
+  document.getElementById('genAt').textContent = D.collected_at ? '采集于 ' + D.collected_at.replace('T',' ').slice(0,16) : '';
+  const b = [];
+  if (D.demo) b.push('当前是<b>演示数据</b>（数字是模拟的）。Nova 推送第一份真实快照后会自动替换。');
+  const bad = D.accounts.filter(a => a.status !== 'ok');
+  if (bad.length) b.push('⚠️ ' + bad.map(a => esc(a.name) + (a.status === 'login_expired' ? ' 登录失效' : ' 未采到')).join('、') + '，下面显示的是它们最近一次的数据。');
+  document.getElementById('banners').innerHTML = b.map(x => `<div class="banner">${x}</div>`).join('');
+
+  const s = D.summary;
+  document.getElementById('kpis').innerHTML = [
+    ['总粉丝', fmt(s.total_followers), `<span class="delta ${cls(s.followers_delta)}">昨日 ${signed(s.followers_delta)}</span>`],
+    ['昨日净增粉', signed(s.followers_delta), '<span class="delta flat">7 个账号合计</span>'],
+    ['昨日播放/阅读', fmt(s.views_yesterday), '<span class="delta flat">各平台合计</span>'],
+    ['跟踪作品', fmt(s.works_total), '<span class="delta flat">近期作品</span>'],
+  ].map(([l,v,x]) => `<div class="card kpi"><div class="label">${l}</div><div class="val">${v}</div>${x}</div>`).join('');
+
+  const sel = document.getElementById('accFilter');
+  D.accounts.forEach(a => sel.insertAdjacentHTML('beforeend', `<option value="${a.id}">${esc(a.platform_name)} · ${esc(a.name)}</option>`));
+  sel.onchange = () => { state.acc = sel.value; state.shown = 20; renderAccounts(); renderWorks(); };
+  document.getElementById('sortBy').onchange = e => { state.sort = e.target.value; state.shown = 20; renderWorks(); };
+  document.getElementById('moreBtn').onclick = () => { state.shown += 20; renderWorks(); };
+  bindSeg('metricSeg', v => { state.metric = v; renderTrend(); });
+  bindSeg('rangeSeg', v => { state.range = +v; renderTrend(); });
+
+  trend = echarts.init(document.getElementById('trendChart'));
+  crossC = echarts.init(document.getElementById('crossChart'));
+  window.addEventListener('resize', () => { trend.resize(); crossC.resize(); });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { renderAccounts(); renderTrend(); renderCross(); renderWorks(); });
+  renderAccounts(); renderTrend(); renderWorks(); renderCross();
+}
+
+function bindSeg(id, fn){
+  const el = document.getElementById(id);
+  el.onclick = e => { const btn = e.target.closest('button'); if (!btn) return;
+    el.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === btn)); fn(btn.dataset.v); };
+}
+
+function renderAccounts(){
+  document.getElementById('accounts').innerHTML = D.accounts.map(a => {
+    const v = a.history.length ? a.history[a.history.length-1].views : null;
+    const warn = a.status === 'ok' ? '' : `<div class="warn">${a.status === 'login_expired' ? '登录失效 · 需扫码' : '今天没采到'}</div>`;
+    return `<div class="card acc ${state.acc === a.id ? 'active' : ''}" data-id="${a.id}">
+      <div class="top"><span class="dot" style="background:${css(colorOf[a.id])}"></span>${esc(a.platform_name)}</div>
+      <div class="name">${esc(a.name)}</div>
+      <div class="f">${fmt(a.followers)}</div>
+      <div class="meta"><span class="${cls(a.followers_delta)}">${signed(a.followers_delta)}</span> 粉 · ${a.platform === 'mp' ? '阅读' : '播放'} ${fmt(v)}</div>${warn}</div>`;
+  }).join('');
+  document.querySelectorAll('.acc').forEach(el => el.onclick = () => {
+    state.acc = state.acc === el.dataset.id ? '' : el.dataset.id; state.shown = 20;
+    document.getElementById('accFilter').value = state.acc;
+    renderAccounts(); renderWorks();
+    document.getElementById('works').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+}
+
+function trendSeries(){
+  let dates = D.dates; if (state.range) dates = dates.slice(-state.range);
+  const series = D.accounts.map(a => {
+    const map = {}; a.history.forEach((h,i) => {
+      let v = state.metric === 'followers' ? h.followers : state.metric === 'views' ? h.views
+        : (i > 0 && h.followers != null && a.history[i-1].followers != null ? h.followers - a.history[i-1].followers : null);
+      map[h.date] = v;
+    });
+    return { id:a.id, name:a.name, data:dates.map(d => map[d] ?? null) };
+  });
+  return { dates, series };
+}
+
+function baseAxis(){
+  return { axisLine:{lineStyle:{color:css('--border')}}, axisTick:{show:false},
+    axisLabel:{color:css('--text-secondary'), fontSize:11}, splitLine:{lineStyle:{color:css('--grid')}} };
+}
+function tooltipStyle(){
+  return { backgroundColor:css('--surface-1'), borderColor:css('--border'), textStyle:{color:css('--text-primary'), fontSize:12},
+    extraCssText:'border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.15)' };
+}
+
+function renderTrend(){
+  const { dates, series } = trendSeries();
+  const ax = baseAxis();
+  trend.setOption({
+    animation:false,
+    grid:{left:8, right:12, top:44, bottom:8, containLabel:true},
+    legend:{top:0, type:'scroll', icon:'roundRect', itemWidth:12, itemHeight:4, textStyle:{color:css('--text-secondary'), fontSize:11}},
+    tooltip:{trigger:'axis', axisPointer:{type:'line', lineStyle:{color:css('--text-tertiary')}}, ...tooltipStyle(),
+      valueFormatter:v => state.metric === 'delta' ? signed(v) : fmt(v)},
+    xAxis:{type:'category', data:dates.map(d => d.slice(5)), boundaryGap:false, ...ax, splitLine:{show:false}},
+    yAxis:{type:'value', scale:state.metric === 'followers', ...ax, axisLine:{show:false}, axisLabel:{...ax.axisLabel, formatter:fmt}},
+    series:series.map(s => ({ type:'line', name:s.name, data:s.data, connectNulls:true, smooth:false, showSymbol:false,
+      symbolSize:8, lineStyle:{width:2}, itemStyle:{color:css(colorOf[s.id])}, emphasis:{focus:'series'} })),
+  }, true);
+  document.getElementById('trendTable').innerHTML = '<table><tr><th>日期</th>' + series.map(s => `<th>${esc(s.name)}</th>`).join('') + '</tr>' +
+    dates.slice().reverse().map((d,ri) => { const i = dates.length-1-ri;
+      return `<tr><td>${d.slice(5)}</td>` + series.map(s => `<td>${state.metric === 'delta' ? signed(s.data[i]) : fmt(s.data[i])}</td>`).join('') + '</tr>'; }).join('') + '</table>';
+}
+
+function renderWorks(){
+  let ws = D.works.filter(w => !state.acc || w.account === state.acc);
+  const key = state.sort;
+  const val = w => key === 'engage' ? (w.views ? ((w.likes||0)+(w.comments||0)+(w.shares||0))/w.views : -1)
+    : key === 'published_at' ? (w.published_at || '') : (w[key] ?? -1);
+  ws.sort((a,b) => { const x = val(a), y = val(b); return x < y ? 1 : x > y ? -1 : 0; });
+  const el = document.getElementById('works');
+  if (!ws.length){ el.innerHTML = '<div class="empty">这个账号还没有作品数据</div>'; document.getElementById('moreBtn').hidden = true; return; }
+  el.innerHTML = ws.slice(0, state.shown).map(w => {
+    const isMp = w.platform === 'mp';
+    const er = w.views ? (((w.likes||0)+(w.comments||0)+(w.shares||0))/w.views*100).toFixed(1)+'%' : '—';
+    const extra = Object.entries(w.extra || {}).map(([k,v]) => `<span>${esc(k)} ${typeof v === 'number' ? fmt(v) : esc(v)}</span>`).join('');
+    const title = w.url ? `<a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.title) || '（无标题）'}</a>` : (esc(w.title) || '（无标题）');
+    return `<div class="card work">
+      <div class="t">${title}</div>
+      <div class="big">${fmt(w.views)}<div class="delta ${cls(w.views_gain)}">${w.views_gain != null ? '昨日 ' + signed(w.views_gain) : ''}</div></div>
+      <div class="m">
+        <span class="acct"><span class="dot" style="background:${css(colorOf[w.account])}"></span>${esc(nameOf[w.account])}</span>
+        <span>${esc(w.published_at || '')}</span>
+        <span>${isMp ? '阅读' : '播放'} ${fmt(w.views)}</span><span>赞 ${fmt(w.likes)}</span><span>评 ${fmt(w.comments)}</span>
+        <span>转 ${fmt(w.shares)}</span><span>藏 ${fmt(w.favorites)}</span>
+        ${w.completion_rate != null ? `<span>完播 ${pct(w.completion_rate)}</span>` : ''}
+        ${w.avg_watch_seconds != null ? `<span>均看 ${w.avg_watch_seconds}s</span>` : ''}
+        ${w.new_followers != null ? `<span>涨粉 ${fmt(w.new_followers)}</span>` : ''}
+        <span>互动率 ${er}</span>${extra}
+      </div></div>`;
+  }).join('');
+  document.getElementById('moreBtn').hidden = ws.length <= state.shown;
+}
+
+function renderCross(){
+  const list = document.getElementById('crossList');
+  const g = D.cross_platform;
+  if (!g.length){ list.innerHTML = '<div class="empty">还没有同时发在多个平台的作品（按标题自动匹配）</div>'; document.getElementById('crossChart').style.display = 'none'; return; }
+  list.innerHTML = g.slice(0, 8).map((x,i) => `<div class="card cross-item ${i === state.cross ? 'on' : ''}" data-i="${i}"><span>${esc(x.title)}</span><span>${x.items.length} 个号 · ${fmt(x.total_views)}</span></div>`).join('');
+  list.querySelectorAll('.cross-item').forEach(el => el.onclick = () => { state.cross = +el.dataset.i; renderCross(); });
+  const cur = g[state.cross] || g[0];
+  const items = cur.items.slice().sort((a,b) => (a.views||0) - (b.views||0));
+  const ax = baseAxis();
+  crossC.setOption({
+    animation:false, grid:{left:8, right:56, top:8, bottom:8, containLabel:true},
+    tooltip:{trigger:'item', ...tooltipStyle(), formatter:p => { const it = items[p.dataIndex];
+      return `<b>${esc(nameOf[it.account])}</b><br>播放 ${fmt(it.views)}<br>赞 ${fmt(it.likes)} · 评 ${fmt(it.comments)} · 转 ${fmt(it.shares)}`; }},
+    xAxis:{type:'value', ...ax, axisLabel:{...ax.axisLabel, formatter:fmt}},
+    yAxis:{type:'category', data:items.map(i => nameOf[i.account]), ...ax, splitLine:{show:false}},
+    series:[{ type:'bar', barMaxWidth:18, data:items.map(i => ({ value:i.views, itemStyle:{color:css(colorOf[i.account]), borderRadius:[0,4,4,0]} })),
+      label:{show:true, position:'right', color:css('--text-secondary'), fontSize:11, formatter:p => fmt(p.value)} }],
+  }, true);
+}
+</script>
+</body>
+</html>
